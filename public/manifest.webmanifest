@@ -1,0 +1,35 @@
+{
+  "name": "Ifá para la vida",
+  "short_name": "Ifá Vida",
+  "description": "Libros, refranes, música, artículos y orientación para comprender y preservar la sabiduría ancestral de Ifá.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "background_color": "#f4f0e7",
+  "theme_color": "#071b21",
+  "lang": "es",
+  "orientation": "any",
+  "categories": ["books", "education", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

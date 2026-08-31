@@ -1,0 +1,31 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "ifa-para-la-vida-copy",
+  "main": "dist/server/index.js",
+  "compatibility_date": "2026-08-31",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": true,
+  "no_bundle": true,
+  "rules": [
+    {
+      "type": "ESModule",
+      "globs": ["**/*.js", "**/*.mjs"]
+    }
+  ],
+  "assets": {
+    "directory": "dist/client",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ifa-para-la-vida-copy",
+      // Sustituir por el identificador que devuelve `wrangler d1 create`.
+      "database_id": "00000000-0000-4000-8000-000000000000"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}

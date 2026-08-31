@@ -1,0 +1,3057 @@
+[
+  {
+    "orden": 1,
+    "nombre": "ÉJÍOGBÈ",
+    "titulo": "BÀBÁ ÉJÍOGBÈ",
+    "familia": "MÉJÌ",
+    "esMeji": true,
+    "refranes": [
+      "Cuando la cabeza se tiene sobre los hombros, el pensamiento sobre el horizonte y los pies en el agua salada, no nos cabe duda de que estamos frente al mar.",
+      "El cerdo puede pasar la vida sobre la piedra, pero prefiere vivir debajo de ella."
+    ],
+    "totalRefranes": 24
+  },
+  {
+    "orden": 2,
+    "nombre": "ÒYÈKÚ MÉJÌ",
+    "titulo": "ÒYÈKÚ MÉJÌ – EJÌ ÒYÈ",
+    "familia": "MÉJÌ",
+    "esMeji": true,
+    "refranes": [
+      "La vida del adivino es mejor que la del labrador",
+      "La palma es su mejor testigo para llevar la cabeza sobre los hombros."
+    ],
+    "totalRefranes": 12
+  },
+  {
+    "orden": 3,
+    "nombre": "ÌWÒRÌ MÉJÌ",
+    "titulo": "ÌWÒRÌ MÉJÌ – EJÌ KOKO",
+    "familia": "MÉJÌ",
+    "esMeji": true,
+    "refranes": [
+      "El cojo no puede correr y el que tiene una sola moneda no puede soltarla.",
+      "Yo nací, pero ya viví en este mundo."
+    ],
+    "totalRefranes": 9
+  },
+  {
+    "orden": 4,
+    "nombre": "ÒDÍ MÉJÌ",
+    "titulo": "ÒDÍ MÉJÌ – IDÍN MÉJÌ",
+    "familia": "MÉJÌ",
+    "esMeji": true,
+    "refranes": [
+      "Usted puede arrepentirse de las cosas pasadas, pero en el presente debe asumir las consecuencias.",
+      "El guerrero de Ifá no va a la guerra con una lanza."
+    ],
+    "totalRefranes": 11
+  },
+  {
+    "orden": 5,
+    "nombre": "ÒBÀRÀ MÉJÌ",
+    "titulo": "ÒBÀRÀ MÉJÌ – JENFIDIHE",
+    "familia": "MÉJÌ",
+    "esMeji": true,
+    "refranes": [
+      "El tiempo es lento para los que esperan, veloz para los que temen, largo para los que sufren, muy corto para los que se regocijan, pero para los que aman, el tiempo es una eternidad.",
+      "La muerte lo odiará tanto que no lo querrá de vuelta en el cielo."
+    ],
+    "totalRefranes": 15
+  },
+  {
+    "orden": 6,
+    "nombre": "ÒKÀNRÀN MÉJÌ",
+    "titulo": "ÒKÀNRÀN MÉJÌ – OKON FERE – ÈJÌ FERE",
+    "familia": "MÉJÌ",
+    "esMeji": true,
+    "refranes": [
+      "El que come alimentos cocinados, no le preocupa el agricultor que los produjo.",
+      "El agua no se puede atar con una soga."
+    ],
+    "totalRefranes": 11
+  },
+  {
+    "orden": 7,
+    "nombre": "ÌRÒSÙN MÉJÌ",
+    "titulo": "ÌRÒSÙN MÉJÌ – APEJU IKÚ – OLÓSÙN MÉJÌ – ÌRÒSÙN ODIDERE",
+    "familia": "MÉJÌ",
+    "esMeji": true,
+    "refranes": [
+      "Hay quien se saca un ojo por ver a otro ciego.",
+      "Nadie sabe lo que hay en el fondo del mar."
+    ],
+    "totalRefranes": 13
+  },
+  {
+    "orden": 8,
+    "nombre": "ÒWÒNRÍN MÉJÌ",
+    "titulo": "ÒWÒNRÍN MÉJÌ – ÈJÌ ÒWÒN",
+    "familia": "MÉJÌ",
+    "esMeji": true,
+    "refranes": [
+      "Una injusticia hecha a uno sólo es una amenaza para todos.",
+      "Quien no ofrece respeto, recogerá agravios."
+    ],
+    "totalRefranes": 12
+  },
+  {
+    "orden": 9,
+    "nombre": "ÒGÚNDÁ MÉJÌ",
+    "titulo": "ÒGÚNDÁ MÉJÌ – EJÌ ÒKÒ",
+    "familia": "MÉJÌ",
+    "esMeji": true,
+    "refranes": [
+      "La mujer del cazador no grita por gusto cuando la flecha de su marido da en el blanco.",
+      "La paciencia y la benevolencia van dentro del cofre de la riqueza."
+    ],
+    "totalRefranes": 16
+  },
+  {
+    "orden": 10,
+    "nombre": "ÒSÁ MÉJÌ",
+    "titulo": "ÒSÁ MÉJÌ – EFUFU LERE ODO GIRI – ÒSÁ ELÉYÈ (ÒSÁ PROPIETARIO DE PÁJAROS)",
+    "familia": "MÉJÌ",
+    "esMeji": true,
+    "refranes": [
+      "El hombre es tan libre como el pájaro en la jaula.",
+      "Hay que saber nadar y guardar la ropa."
+    ],
+    "totalRefranes": 13
+  },
+  {
+    "orden": 11,
+    "nombre": "ÒTURA MÉJÌ",
+    "titulo": "ÒTURA MÉJÌ – ENI BABA YABA – ÒTURA ELEJO (ÒTURA HABRÁ PROCESO JUDICIAL)",
+    "familia": "MÉJÌ",
+    "esMeji": true,
+    "refranes": [
+      "El sol no puede atrapar la luna.",
+      "El que trabaja con añil se tiñe la ropa."
+    ],
+    "totalRefranes": 9
+  },
+  {
+    "orden": 12,
+    "nombre": "ÌRÈTÈ MÉJÌ",
+    "titulo": "ÌRÈTÈ MÉJÌ – ÈJÌ ELÉMÈRÈ",
+    "familia": "MÉJÌ",
+    "esMeji": true,
+    "refranes": [
+      "De sembrar tres árboles, alcanzaré mi prosperidad.",
+      "La sangre resucita."
+    ],
+    "totalRefranes": 11
+  },
+  {
+    "orden": 13,
+    "nombre": "ÌKÁ MÉJÌ",
+    "titulo": "ÌKÁ MÉJÌ – IKERE IYANSI",
+    "familia": "MÉJÌ",
+    "esMeji": true,
+    "refranes": [
+      "La modestia y la sencillez van dentro del cofre de la riqueza.",
+      "El güiro cae, al agua, pero no cae al fondo."
+    ],
+    "totalRefranes": 18
+  },
+  {
+    "orden": 14,
+    "nombre": "ÒTÚRÚPÒN MÉJÌ",
+    "titulo": "ÒTÚRÚPÒN MÉJÌ – OLOGBÓN MÉJÌ",
+    "familia": "MÉJÌ",
+    "esMeji": true,
+    "refranes": [
+      "La paja seca le dijo a la verde, cuando yo finalice mi vida tú comienzas la tuya.",
+      "Una piedra no hace camino."
+    ],
+    "totalRefranes": 10
+  },
+  {
+    "orden": 15,
+    "nombre": "ÒŞÈ MÉJÌ",
+    "titulo": "ÒŞÈ MÉJÌ – ÒŞÈGÚNMÉJÌ – ÒŞÈ ONIJÀ (ÒŞÈ EL BATALLADOR)",
+    "familia": "MÉJÌ",
+    "esMeji": true,
+    "refranes": [
+      "Del cielo me cae dinero y si no tengo cautela me sepultará.",
+      "La aurora del día es visible para todos."
+    ],
+    "totalRefranes": 13
+  },
+  {
+    "orden": 16,
+    "nombre": "OFÚN MÉJÌ",
+    "titulo": "OFÚN MÉJÌ – ORÀNGÚN MÉJÌ",
+    "familia": "MÉJÌ",
+    "esMeji": true,
+    "refranes": [
+      "La muerte nunca está lejos ni cansada.",
+      "La pluma de cotorra es la luz con la que se divisa el futuro."
+    ],
+    "totalRefranes": 17
+  },
+  {
+    "orden": 17,
+    "nombre": "OGBÈ ÒYÈKÚ",
+    "titulo": "OGBÈ ÒYÈKÚ – OGBÈ ALÁMÚÚLÚ (OGBÈ DUEÑO DE LA DIVERSIDAD) (17)",
+    "familia": "OGBÈ",
+    "esMeji": false,
+    "refranes": [
+      "La cabeza que no ha de ir desnuda, encontrará un sombrero cuando abra el mercado.",
+      "El arco iris sólo ocupa el tramo que Olódùmarè le marca."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 18,
+    "nombre": "OGBÈ ÌWÒRÌ",
+    "titulo": "OGBÈ ÌWÒRÌ - OGBÈ WÈHIN – OGBÈ BO JU WEYIN – OGBÈ IWEYIN",
+    "familia": "OGBÈ",
+    "esMeji": false,
+    "refranes": [
+      "Cuando una aguja se le cae a un leproso, se esfuerza para volver a apoderarse de ella.",
+      "Los Odù de Ifá son más fuertes que la brujería."
+    ],
+    "totalRefranes": 10
+  },
+  {
+    "orden": 19,
+    "nombre": "OGBÈ ÒDÍ",
+    "titulo": "OGBÈ ÒDÍ – OGBÈ IDI – OGBÈ DÍNÁDÍNÁ (OGBÈ BLOQUEA LA RUTA) – OGBÈ DÍMÙDÍMÙ (OGBÈ EL QUE AGARRA) – OGBÈDÍ KAKA OGBÈDÍ LILE (OGBÈDÍ FUERTE PARA TENER HIJOS)",
+    "familia": "OGBÈ",
+    "esMeji": false,
+    "refranes": [
+      "Pagan justos por pecadores.",
+      "Cada cual vino para lo que Olódùmarè lo manda."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 20,
+    "nombre": "OGBÈ ÒBÀRÀ",
+    "titulo": "OGBÈ ÒBÀRÀ – OGBÈ GBÀ’RÀ DÀ",
+    "familia": "OGBÈ",
+    "esMeji": false,
+    "refranes": [
+      "El dolor y la pérdida más grande es el amor mal correspondido.",
+      "El murciélago con la cabeza para abajo, observa de la manera que se comportan los demás pájaros."
+    ],
+    "totalRefranes": 8
+  },
+  {
+    "orden": 21,
+    "nombre": "OGBÈ ÒKÀNRÀN",
+    "titulo": "OGBÈ ÒKÀNRÀN",
+    "familia": "OGBÈ",
+    "esMeji": false,
+    "refranes": [
+      "El calor no está en la ropa, sino en la piel.",
+      "El hombre desaprueba lo que no puede hacer."
+    ],
+    "totalRefranes": 9
+  },
+  {
+    "orden": 22,
+    "nombre": "OGBÈ ÌRÒSÙN",
+    "titulo": "OGBÈ ÌRÒSÙN – OGBÈ EMIKO – OGBÈ MAASUN – OGBÈ MOWO RINTELE – OGBÈ MOWO RIBALE – OGBÈ DÒSÙNMÚ – OGBÈ DÁWOSÙN",
+    "familia": "OGBÈ",
+    "esMeji": false,
+    "refranes": [
+      "Las mentiras viajan por veinte años y jamás llegan.",
+      "Un mentiroso salió por seis meses y jamás regresó."
+    ],
+    "totalRefranes": 12
+  },
+  {
+    "orden": 23,
+    "nombre": "OGBÈ ÒWÒNRÍN",
+    "titulo": "OGBÈ ÒWÒNRÍN – OGBÈ HUNLE – OGBÈ WÚNLÉ",
+    "familia": "OGBÈ",
+    "esMeji": false,
+    "refranes": [
+      "Al este y al oeste mi casa es la mejor.",
+      "Usted es candil de la calle y oscuridad de su casa"
+    ],
+    "totalRefranes": 11
+  },
+  {
+    "orden": 24,
+    "nombre": "OGBÈ ÒGÚNDÁ",
+    "titulo": "OGBÈ ÒGÚNDÁ – OGBÈ YONU – OGBÈ SURU – OGBÈ OLIGUN – OGBÈ ÈGÙN – OGBÈ IYÓNÚ ÌYÁ MI",
+    "familia": "OGBÈ",
+    "esMeji": false,
+    "refranes": [
+      "La oveja todavía está vistiendo la lana del año pasado.",
+      "Según los cocodrilos viva del río, Ogbè Yonu será eterno."
+    ],
+    "totalRefranes": 16
+  },
+  {
+    "orden": 25,
+    "nombre": "OGBÈ ÒSÁ",
+    "titulo": "OGBÈ ÒSÁ – OGBÈ RUKUSA – OGBÈ’SÁ – OGBÈ SÒÓTÓ",
+    "familia": "OGBÈ",
+    "esMeji": false,
+    "refranes": [
+      "El que traiciona al amigo muere de la misma forma que el carnero.",
+      "Aquel que desea la muerte de otro es porque ya está muerto."
+    ],
+    "totalRefranes": 12
+  },
+  {
+    "orden": 26,
+    "nombre": "OGBÈ ÒTURA",
+    "titulo": "OGBÈ ÒTURA – OGBÈ ALÁARÁ – OGBÈ KUNLE ARA – OGBÈ KUNLE JO – OGBÈ JÈGBÈ – OTURADU – OGBÈ ÀLÀŞO FUNFUN (OGBÈ PROPIETARIO DE LOS VESTIDOS BLANCOS) – OGBÈ KÒSÉJO (NO FUE AL PROCESO JUDICIAL) (26)",
+    "familia": "OGBÈ",
+    "esMeji": false,
+    "refranes": [
+      "La tierra se pudre pero no se muere.",
+      "El que pida un fósforo debe pedir primero un tabaco, sino se irá con la candela sin recompensa."
+    ],
+    "totalRefranes": 11
+  },
+  {
+    "orden": 27,
+    "nombre": "OGBÈ ÌRÈTÈ",
+    "titulo": "OGBÈ ÌRÈTÈ – OGBÈ ATÈ – OGBÈ SI LEKUN OTE – OBAKETEKETE ORUKO – OGBÈ ŞÉÈTÈ – OGBÈ MOLÓWÓ (OGBÈ TENGO EL BOLSILLO LLENO DE DINERO) – OGBÈ ALARÉRÉ OWÓ (PROPIETARIO DE LA CASA DEL DINERO)",
+    "familia": "OGBÈ",
+    "esMeji": false,
+    "refranes": [
+      "La comadre compró escoba nueva.",
+      "La lengua perdió la cabeza."
+    ],
+    "totalRefranes": 7
+  },
+  {
+    "orden": 28,
+    "nombre": "OGBÈ ÌKÁ",
+    "titulo": "OGBÈ ÌKÁ – OGBÈ BI BIKÁ – OGBÈ EKA – OGBÈ ALAYOKA – OGBÈ AYOKA",
+    "familia": "OGBÈ",
+    "esMeji": false,
+    "refranes": [
+      "El mayor que se propasa con exceso, pierde todo el respeto y el prestigio.",
+      "Si usted quiere ayudar a otra persona, hágalo completo."
+    ],
+    "totalRefranes": 8
+  },
+  {
+    "orden": 29,
+    "nombre": "OGBÈ ÒTÚRÚPÒN",
+    "titulo": "OGBÈ ÒTÚRÚPÒN – OGBÈ T’ÓMOPÒN – OGBÈ TÚN OMO PÓN (TRAE UN NIÑO NUEVO A SUS ESPALDAS)",
+    "familia": "OGBÈ",
+    "esMeji": false,
+    "refranes": [
+      "Cuando un niño llora hace llorar a su madre.",
+      "Alguien pudo hacer el ñame más que Olódùmarè mismo"
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 30,
+    "nombre": "OGBÈ ÒŞÉ",
+    "titulo": "OGBÈ ÒŞÉ – OGBÈ ŞANWO – OGBÈ KOWOJO – OGBÈ ŞEGÚN (OGBÈ VICTORIOSO)",
+    "familia": "OGBÈ",
+    "esMeji": false,
+    "refranes": [
+      "El hombre moral su espíritu muere.",
+      "La carrera se va delante de los bueyes."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 31,
+    "nombre": "OGBÈ ÒFÚN",
+    "titulo": "OGBÈ ÒFÚN – OGBÈ FÚNFÚN NLO – OGBÈ FOHUN F’ÒLÒHUN",
+    "familia": "OGBÈ",
+    "esMeji": false,
+    "refranes": [
+      "Para ser respetado, primero hay que respetar.",
+      "La bendición de Dios no puede ser forzada."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 32,
+    "nombre": "ÒYÈKÚ NI LOGBÈ",
+    "titulo": "BÀBÁ ÒYÈKÚ NI LOGBÈ – ÒYÈKÚ L’OGBÈ (32)",
+    "familia": "ÒYÈKÚ",
+    "esMeji": false,
+    "refranes": [
+      "En los ojos del joven arde la llama y en los ojos del viejo brilla la luz.",
+      "Cosa trocada en reunión se resuelve."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 33,
+    "nombre": "ÒYÈKÚ ÌWÒRÌ",
+    "titulo": "ÒYÈKÚ ÌWÒRÌ – ÒYÈKÚ BI GORI – ÒYÈKÚ PITI PITI – ÒYÈKÚ BÌWÒRÌ – ÒYÈKÚBÌWÒRÌLODÒ",
+    "familia": "ÒYÈKÚ",
+    "esMeji": false,
+    "refranes": [
+      "Más vale comer poco todos los días que mucho una sola vez.",
+      "El barco que sale de recorrido regresa como el acero a la vaina."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 34,
+    "nombre": "ÒYÈKÚ ÒDÍ",
+    "titulo": "ÒYÈKÚ ÒDÍ – ÒYÈKÚ S’ÌDIN – ÒYÈKÚF’OWÓRADÍ",
+    "familia": "ÒYÈKÚ",
+    "esMeji": false,
+    "refranes": [
+      "Diga siempre la verdad para que Olódùmarè le dé la suerte.",
+      "No se precipite para cuando usted llegue, lo que vaya a suceder ya haya pasado."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 35,
+    "nombre": "ÒYÈKÚ PALABA",
+    "titulo": "ÒYÈKÚ PALABA – ÒYÈKÚ BABARA – ÒYÈKÚ ÒBÀRÀ",
+    "familia": "ÒYÈKÚ",
+    "esMeji": false,
+    "refranes": [
+      "Un guapo amansa a otro guapo.",
+      "El caballo solamente entiende a su amo."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 36,
+    "nombre": "ÒYÈKÚ ÒKÀNRÀN",
+    "titulo": "ÒYÈKÚ ÒKÀNRÀN – ÒYÈKÚ ELEKAN – ÒYÈKÚPELEKAN",
+    "familia": "ÒYÈKÚ",
+    "esMeji": false,
+    "refranes": [
+      "Lo que pueda hacer hoy con poco mañana le costará.",
+      "La vida de los muertos está en la memoria de Ifá."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 37,
+    "nombre": "ÒYÈKÚ ÌRÒSÙN",
+    "titulo": "ÒYÈKÚ ÌRÒSÙN – ÒYÈKÚ ÒGÒSÙN – ÒYÈKÚ ALAISÚN (PROPIETARIO DEL INSOMNIO)",
+    "familia": "ÒYÈKÚ",
+    "esMeji": false,
+    "refranes": [
+      "Tenga siempre buena forma hasta para cobrar si le deben.",
+      "El que tiene duda no tiene seguridad."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 38,
+    "nombre": "ÒYÈKÚ ÒWÒRÍN",
+    "titulo": "ÒYÈKÚ ÒWÒRÍN – ÒYÈWONRINMÌ – OYÈ WÒNRÌN MI (PICA EN PEDAZOS Y LO TRAGA)",
+    "familia": "ÒYÈKÚ",
+    "esMeji": false,
+    "refranes": [
+      "El que me ensucia no me puede limpiar.",
+      "A veces la enfermedad se llama incumplimiento."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 39,
+    "nombre": "ÒYÈKÚ ÒGÚNDÁ",
+    "titulo": "ÒYÈKÚ ÒGÚNDÁ – ÒYÈKÚ OJÓNDÁ – ÒYÈKÚ EGÚNTÁN",
+    "familia": "ÒYÈKÚ",
+    "esMeji": false,
+    "refranes": [
+      "El perro tiene cuatro patas y coge un solo camino.",
+      "Oído que oye todas las lenguas trastorna su cabeza."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 40,
+    "nombre": "ÒYÈKÚ ÒSÁ",
+    "titulo": "ÒYÈKÚ ÒSÁ – ÒYÈKÚ T’EKÚ ÒSÁ – ÒYÈKÚ GASÁ",
+    "familia": "ÒYÈKÚ",
+    "esMeji": false,
+    "refranes": [
+      "El vanidoso quiere ser higo seco antes de haber sido maduro.",
+      "No desprecies a aquel que te botó de la miseria."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 41,
+    "nombre": "ÒYÈKÚ ÒTURA",
+    "titulo": "ÒYÈKÚ ÒTURA – ÒYÈKÚBÙYÈ – ÒYÈKÚ BATUYE – ÒYÈKÚ TÈSIA",
+    "familia": "ÒYÈKÚ",
+    "esMeji": false,
+    "refranes": [
+      "A ningún matador le gusta que le pasen el cuchillo por el pescuezo.",
+      "El que no sabe es como el que no ve."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 42,
+    "nombre": "ÒYÈKÚ ÌRÈTÈ",
+    "titulo": "ÒYÈKÚ ÌRÈTÈ – ÒPÒKÚ ÌRÈTÈ",
+    "familia": "ÒYÈKÚ",
+    "esMeji": false,
+    "refranes": [
+      "Aunque seas rey considera al que esté sentenciado.",
+      "Hay quien pone el corazón donde hay interés."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 43,
+    "nombre": "ÒYÈKÚ BIKA LOMÍ",
+    "titulo": "ÒYÈKÚ BIKA LOMÍ – ÒYÈKÚ ÌKÁ – ÒYÈKÚ BÌKÁ ÒYÈKÚBEKÁ",
+    "familia": "ÒYÈKÚ",
+    "esMeji": false,
+    "refranes": [
+      "El mal que hagas al prójimo te vuelve por la mano de Dios.",
+      "El camino no dice a nadie de los trabajos que pasaron los que pasaron sobre él."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 44,
+    "nombre": "ÒYÈKÚ ÒTÚRÚPÒN",
+    "titulo": "ÒYÈKÚ ÒTÚRÚPÒN – ÒYÈKÚ BÀTÚRÚPÒN – ÒYÈKÚ BATUTU",
+    "familia": "ÒYÈKÚ",
+    "esMeji": false,
+    "refranes": [
+      "Por los malos consejos se hunde a un pueblo.",
+      "Si los de su casa no lo consideran, los vecinos mucho menos."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 45,
+    "nombre": "ÒYÈKÚ ÒŞÉ",
+    "titulo": "ÒYÈKÚ ÒŞÉ – ÒYÈKÚ P’ÒŞÉ – ÒYÈKÚ P’AKU ÒŞÉ – ÒYÈKÚ ÌŞÉ",
+    "familia": "ÒYÈKÚ",
+    "esMeji": false,
+    "refranes": [
+      "Vinimos a este mundo uno a uno y uno a uno tenemos que irnos.",
+      "El enfermo tiene empaquetada su ropa."
+    ],
+    "totalRefranes": 6
+  },
+  {
+    "orden": 46,
+    "nombre": "ÒYÈKÙ ÒFÚN",
+    "titulo": "ÒYÈKÙ ÒFÚN – ÒYÈKÚ FUU – ÒYÈKÙ BEDURA",
+    "familia": "ÒYÈKÚ",
+    "esMeji": false,
+    "refranes": [
+      "No dejes lo cierto por lo dudoso.",
+      "El aviso dado por un menor a veces es tomado como un recurso desesperado."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 47,
+    "nombre": "ÌWÒRÌ ABOGBÈ",
+    "titulo": "ÌWÒRÌ ABOGBÈ (47) – ÌWÒRÌ OGBÈ",
+    "familia": "ÌWÒRÌ",
+    "esMeji": false,
+    "refranes": [
+      "Las hojas del árbol caído juguetes del viento son.",
+      "Usted no es perro que sigue a su amo."
+    ],
+    "totalRefranes": 15
+  },
+  {
+    "orden": 48,
+    "nombre": "ÌWÒRÌ ÒYÈKÚ",
+    "titulo": "ÌWÒRÌ ÒYÈKÚ",
+    "familia": "ÌWÒRÌ",
+    "esMeji": false,
+    "refranes": [
+      "En boca cerrada no entran moscas.",
+      "El murciélago se cuelga patas arriba, pero así ve las acciones de los pájaros."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 49,
+    "nombre": "ÌWÒRÌ ÒDÍ",
+    "titulo": "ÌWÒRÌ ÒDÍ – ÌWÒRÌ BODE – ÌWÒRÌ WÒ’DÍ",
+    "familia": "ÌWÒRÌ",
+    "esMeji": false,
+    "refranes": [
+      "Lo negro no se vuelve blanco.",
+      "No hay ninguna mujer embarazada que no pueda dar a luz a un sacerdote de Ifá."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 50,
+    "nombre": "ÌWÒRÌ ÒBÀRÀ",
+    "titulo": "ÌWÒRÌ ÒBÀRÀ – ÌWÒRÌ BERE – ÌWÒRÌ ÒPÀJÙBÀ – ÌWÒRÌ ÒBÈRÈ.",
+    "familia": "ÌWÒRÌ",
+    "esMeji": false,
+    "refranes": [
+      "Tanto va el cántaro a la fuente hasta que se rompe.",
+      "Por tener buen corazón pierde."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 51,
+    "nombre": "ÌWÒRÌ ÒKÀNRÀN",
+    "titulo": "ÌWÒRÌ ÒKÀNRÀN - ÌWÒRÌ NÌKÀNRÀN",
+    "familia": "ÌWÒRÌ",
+    "esMeji": false,
+    "refranes": [
+      "Todo lo malo se ha ido por el escusado.",
+      "Lo que buscas por delante, lo tienes detrás."
+    ],
+    "totalRefranes": 7
+  },
+  {
+    "orden": 52,
+    "nombre": "ÌWÒRÌ ÌRÒSÙN",
+    "titulo": "ÌWÒRÌ ÌRÒSÙN – ÌWÒRÌ KOSO – ÌWÒRÌ OLÓSÚN (PROPIETARIO DEL SUEÑO)",
+    "familia": "ÌWÒRÌ",
+    "esMeji": false,
+    "refranes": [
+      "Lo que se anuncia se vende.",
+      "La paloma usa su ala derecha e izquierda para acomodar las cosas nuevas en la casa"
+    ],
+    "totalRefranes": 7
+  },
+  {
+    "orden": 53,
+    "nombre": "ÌWÒRÌ ÒWÒNRÍN",
+    "titulo": "ÌWÒRÌ ÒWÒNRÍN – ÌWÒRÌ ÒWÁRÍ – ÌWÒRÌ ELÉRÍ",
+    "familia": "ÌWÒRÌ",
+    "esMeji": false,
+    "refranes": [
+      "El que canta espanta sus males.",
+      "Olórun no le abre las puertas a aquel que no se la abrió su hermano."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 54,
+    "nombre": "ÌWÒRÌ ÒGÚNDÁ",
+    "titulo": "ÌWÒRÌ ÒGÚNDÁ – ÌWÒRÌ ÀWÈDÁ – ÌWÒRÌ EGÚNTÁN",
+    "familia": "ÌWÒRÌ",
+    "esMeji": false,
+    "refranes": [
+      "La traición está a la mesa.",
+      "La persona que está acechándome en la guerra detiene la guerra."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 55,
+    "nombre": "ÌWÒRÌ ÒSÁ",
+    "titulo": "ÌWÒRÌ ÒSÁ – ÌWÒRÌ WÒSÁ",
+    "familia": "ÌWÒRÌ",
+    "esMeji": false,
+    "refranes": [
+      "El más débil pierde."
+    ],
+    "totalRefranes": 1
+  },
+  {
+    "orden": 56,
+    "nombre": "ÌWÒRÌ ÒTURA",
+    "titulo": "ÌWÒRÌ ÒTURA – ÌWÒRÌ WÒTU – ÌWÒRÌ WOTÚRÁ",
+    "familia": "ÌWÒRÌ",
+    "esMeji": false,
+    "refranes": [
+      "La boca que come azúcar come lo bueno y come lo malo, come sal.",
+      "Mire bien por donde camina."
+    ],
+    "totalRefranes": 7
+  },
+  {
+    "orden": 57,
+    "nombre": "ÌWÒRÌ ÌRÈTÈ",
+    "titulo": "ÌWÒRÌ ÌRÈTÈ – ÌWÒRÌ ATÈ – ÌWÒRÌ WÈRÈ – ÌWÒRÌ BIRÈTÈ – ÌWÒRÌ ROTE",
+    "familia": "ÌWÒRÌ",
+    "esMeji": false,
+    "refranes": [
+      "La calle no se dobla por la esquina sino por el centro.",
+      "El gallo pica al pollón porque ve en él un futuro rival."
+    ],
+    "totalRefranes": 7
+  },
+  {
+    "orden": 58,
+    "nombre": "ÌWÒRÌ BOKA",
+    "titulo": "ÌWÒRÌ BOKA – ÌWÒRÌ ÀYÒKÁ – ÌWÒRÌ ÒKÁ",
+    "familia": "ÌWÒRÌ",
+    "esMeji": false,
+    "refranes": [
+      "Cuando usted se asustó no investigó por qué."
+    ],
+    "totalRefranes": 1
+  },
+  {
+    "orden": 59,
+    "nombre": "ÌWÒRÌ ÒTÚRÚPÒN",
+    "titulo": "ÌWÒRÌ ÒTÚRÚPÒN – ÌWÒRÌ BA TUUTUU",
+    "familia": "ÌWÒRÌ",
+    "esMeji": false,
+    "refranes": [
+      "En que se casa, casa quiere.",
+      "En el frío ni el calor pueden matar al halcón."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 60,
+    "nombre": "ÌWÒRÌ ÒŞÉ",
+    "titulo": "ÌWÒRÌ ÒŞÉ – ÌWÒRÌ BO ŞÉ NŞÉ ENU",
+    "familia": "ÌWÒRÌ",
+    "esMeji": false,
+    "refranes": [
+      "No dejes lo cierto por lo dudoso.",
+      "Una sola cabeza no puede gobernar dos tierras separadas."
+    ],
+    "totalRefranes": 6
+  },
+  {
+    "orden": 61,
+    "nombre": "ÌWÒRÌ ÒFÚN",
+    "titulo": "ÌWÒRÌ ÒFÚN – ÌWÒRÌ WÒFÚN",
+    "familia": "ÌWÒRÌ",
+    "esMeji": false,
+    "refranes": [
+      "El polluelo que percibía la gallina es porque le comió la pata a una cucaracha.",
+      "Cría cuervos y te sacarán los ojos."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 62,
+    "nombre": "ÒDÍ OGBÈ",
+    "titulo": "ÒDÍ OGBÈ – EDI GBERE – ÌDIN’GBÈ (62)",
+    "familia": "ÒDÍ",
+    "esMeji": false,
+    "refranes": [
+      "La voz de Edigbere llena todo el Igbodu de Ifá.",
+      "Si una madre pare a un hijo, puede volver a nacer de su hijo."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 63,
+    "nombre": "ÒDÍ ÒYÈKÚ",
+    "titulo": "ÒDÍ ÒYÈKÚ – ÒDÍ ARIKU – ÌDIN GÈLÈDÉ",
+    "familia": "ÒDÍ",
+    "esMeji": false,
+    "refranes": [
+      "Nadie muere cuando nadie quiere, sino cuando le toca.",
+      "El perro que tiene hueso en la boca no puede aullar."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 64,
+    "nombre": "ÒDÍ ÌWÒRÌ",
+    "titulo": "ÒDÍ ÌWÒRÌ – ÒDÍ ORO – ÌDIN WÒRÌ",
+    "familia": "ÒDÍ",
+    "esMeji": false,
+    "refranes": [
+      "Lo chiquito se hace grande.",
+      "Todo el cuerpo duerme menos la nariz."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 65,
+    "nombre": "ÒDÍ ÒBÀRÀ",
+    "titulo": "ÒDÍ ÒBÀRÀ – ÒDÍBÀRÀ",
+    "familia": "ÒDÍ",
+    "esMeji": false,
+    "refranes": [
+      "Peonía no sabe si queda prieta o colorada.",
+      "El perro tiene cuatro patas y coge un sólo camino."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 66,
+    "nombre": "ÒDÍ ÒKÀNRÀN",
+    "titulo": "ÒDÍ ÒKÀNRÀN",
+    "familia": "ÒDÍ",
+    "esMeji": false,
+    "refranes": [
+      "Cuando no se puede ser curado puede ser matado.",
+      "Si bien no le hecho, daño tampoco."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 67,
+    "nombre": "ÒDÍ ÌROSÙN",
+    "titulo": "ÒDÍ ÌROSÙN – ÌDIN ÀÌSÙN (LA ORUGA NO DUERME)",
+    "familia": "ÒDÍ",
+    "esMeji": false,
+    "refranes": [
+      "Uno es el mejor guardián de su negocio.",
+      "Todo lo que brilla no es oro."
+    ],
+    "totalRefranes": 9
+  },
+  {
+    "orden": 68,
+    "nombre": "ÒDÍ ÒWÒNRÌN",
+    "titulo": "ÒDÍ ÒWÒNRÌN – ÒDÍ OMO NI IFÁŞÉ – ÌDÍN ÀÁRÍN",
+    "familia": "ÒDÍ",
+    "esMeji": false,
+    "refranes": [
+      "Se acuerda de Shangó cuando truena.",
+      "Una palabra de ánimo germina en el hombre."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 69,
+    "nombre": "ÒDÍ ÒGÚNDÁ",
+    "titulo": "ÒDÍ ÒGÚNDÁ",
+    "familia": "ÒDÍ",
+    "esMeji": false,
+    "refranes": [
+      "Estira la mano hasta donde alcance.",
+      "Al que velan no escapa."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 70,
+    "nombre": "ÒDÍ ÒSÁ",
+    "titulo": "ÒDÍ ÒSÁ – ÒDÍ’SÁ",
+    "familia": "ÒDÍ",
+    "esMeji": false,
+    "refranes": [
+      "Estira la mano hasta donde alcance.",
+      "Bibijagua carga lo que puede y lo que no lo deja."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 71,
+    "nombre": "ÒDÍ ÒTURA",
+    "titulo": "ÒDÍ ÒTURA – ÒDÍ ATAKO FIYAN – ÌDIN ATÀGÒ – ÌDIN MÒRÈ",
+    "familia": "ÒDÍ",
+    "esMeji": false,
+    "refranes": [
+      "La vida es como las hojas de la palmera en el camino.",
+      "La cabeza de codorniz se volverá cabeza de buey en su caso."
+    ],
+    "totalRefranes": 7
+  },
+  {
+    "orden": 72,
+    "nombre": "ÒDÍ ÌRÈTE",
+    "titulo": "ÒDÍ ÌRÈTE – ÒDÍ LEKE – ÌDIN AMÌLÈKÈ",
+    "familia": "ÒDÍ",
+    "esMeji": false,
+    "refranes": [
+      "Hasta digno de todos los favores pero, no hagas ni aceptes ninguno.",
+      "Un perro sordo no sirve para cazar."
+    ],
+    "totalRefranes": 7
+  },
+  {
+    "orden": 73,
+    "nombre": "ÒDÍ ÌKÁ",
+    "titulo": "ÒDÍ ÌKÁ – ÒDÍ’KÁ",
+    "familia": "ÒDÍ",
+    "esMeji": false,
+    "refranes": [
+      "El que aplaude los actos de un malvado es de su propia calaña.",
+      "Para vivir en paz es más necesario esconder los méritos que los defectos."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 74,
+    "nombre": "ÒDÍ ÒTÚRÚPÒN",
+    "titulo": "ÒDÍ ÒTÚRÚPÒN",
+    "familia": "ÒDÍ",
+    "esMeji": false,
+    "refranes": [
+      "El que por su gusto muere la muerte de sabe a gloria.",
+      "Él está aplicándose en su obra."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 75,
+    "nombre": "ÒDÍ ÒŞÉ",
+    "titulo": "ÒDÍ ÒŞÉ",
+    "familia": "ÒDÍ",
+    "esMeji": false,
+    "refranes": [
+      "El río arrastra a la persona adulta cuando no conoce su peso.",
+      "Absuelto por falta de pruebas."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 76,
+    "nombre": "ÒDÍ ÒFÚN",
+    "titulo": "ÒDÍ ÒFÚN – ÒDÍ FUN ‘NBÒ",
+    "familia": "ÒDÍ",
+    "esMeji": false,
+    "refranes": [
+      "Mientras más lejos mejor.",
+      "Edidi los sujeta en la casa y Òfún los bloquea en el bosque."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 77,
+    "nombre": "ÌRÒSÙN MBO",
+    "titulo": "ÌRÒSÙN MBO – ÌRÒSÙN OGBÈ – ÌRÒSÙN AGBÈ – ÌRÒSÙN GBÈMÍ – ÌRÒSÙN ÒKÁNJÙWÀ (107)",
+    "familia": "ÌRÒSÙN",
+    "esMeji": false,
+    "refranes": [
+      "El que nació para cabeza no se queda en la cola.",
+      "El sacrificio será recompensado."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 78,
+    "nombre": "ÌRÒSÙN ÒYÈKÚ",
+    "titulo": "ÌRÒSÙN ÒYÈKÚ – ÌRÒSÙN TAKÈLÈKÙ",
+    "familia": "ÌRÒSÙN",
+    "esMeji": false,
+    "refranes": [
+      "Al que le pique el escorpión que busque pala y azadón.",
+      "El adivino debe morirse, el médico no es inmortal, el mago no puede vivir para siempre."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 79,
+    "nombre": "ÌRÒSÙN ÌWÒRÌ",
+    "titulo": "ÌRÒSÙN ÌWÒRÌ – ÌRÒSÙN ÀWÒYÈ – ÌRÒSÙN NWÒYE",
+    "familia": "ÌRÒSÙN",
+    "esMeji": false,
+    "refranes": [
+      "No coja lo que no es suyo.",
+      "Una vida que tiene sabor de dulzura sin cualquier amargura es aburrida."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 80,
+    "nombre": "ÌRÒSÙN ÒDÍ",
+    "titulo": "ÌRÒSÙN ÒDÍ – OLÓSÙN DÍN – ÌRÒSÙN ALÁDÌN ÍN – ÌRÒSÙN’DÍN",
+    "familia": "ÌRÒSÙN",
+    "esMeji": false,
+    "refranes": [
+      "La mano está corta y no llega abajo.",
+      "Ama a quien te ama y no a quien te guste."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 81,
+    "nombre": "ÌRÒSÙN ÒBÀRÀ",
+    "titulo": "ÌRÒSÙN ÒBÀRÀ – ÌRÒSÙN ÈGÀ",
+    "familia": "ÌRÒSÙN",
+    "esMeji": false,
+    "refranes": [
+      "Rey que pierde su corona.",
+      "Una vida de dar y tomar le da a uno un lugar agradable en el mundo para vivir."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 82,
+    "nombre": "ÌRÒSÙN ÒKÀNRÀN",
+    "titulo": "ÌRÒSÙN ÒKÀNRÀN",
+    "familia": "ÌRÒSÙN",
+    "esMeji": false,
+    "refranes": [
+      "No engañes al que no sabe.",
+      "Palabra dada, palabra empeñada."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 83,
+    "nombre": "ÌRÒSÙN ÒWÒNRÍN",
+    "titulo": "ÌRÒSÙN ÒWÒNRÍN – ÌRÒSÙN ELÉRÍN",
+    "familia": "ÌRÒSÙN",
+    "esMeji": false,
+    "refranes": [
+      "Cría cuervos y te sacarán los ojos.",
+      "Amigo de hoy y enemigo de mañana."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 84,
+    "nombre": "ÌRÒSÙN ÒGÚNDÁ",
+    "titulo": "ÌRÒSÙN ÒGÚNDÁ – ÌRÒSÙN GÉDÁMÓYÁN – ÌRÒSÙN EGÚNTÁN – ÌRÒSÙN TÓDÁ – ÌRÒSÙN GEDA",
+    "familia": "ÌRÒSÙN",
+    "esMeji": false,
+    "refranes": [
+      "El que empuja no se da golpes.",
+      "Un solo palo no hace monte."
+    ],
+    "totalRefranes": 6
+  },
+  {
+    "orden": 85,
+    "nombre": "ÌRÒSÙN ÒSÁ",
+    "titulo": "ÌRÒSÙN ÒSÁ – ÌRÒSÙN SÁÀRÁ",
+    "familia": "ÌRÒSÙN",
+    "esMeji": false,
+    "refranes": [
+      "El mal búsquelo en su casa.",
+      "Vienen un rey que le puede quitar la corona."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 86,
+    "nombre": "ÌRÒSÙN ÒTURA",
+    "titulo": "ÌRÒSÙN ÒTURA – ÌRÒSÙN ATÉÉRÉ – ÌRÒSÙN TURALE",
+    "familia": "ÌRÒSÙN",
+    "esMeji": false,
+    "refranes": [
+      "No se meta en lo que no sepa."
+    ],
+    "totalRefranes": 1
+  },
+  {
+    "orden": 87,
+    "nombre": "ÌRÒSÙN ÌRÈTÈ",
+    "titulo": "ÌRÒSÙN ÌRÈTÈ – ÌRÒSÙN NPÈMÍ – ÌRÒSÙN ÒPÈNMÉ – ÌRÒSÙN ÀNÀMÚ – ÌRÒSÙN ATÈ",
+    "familia": "ÌRÒSÙN",
+    "esMeji": false,
+    "refranes": [
+      "El hambre es mala consejera.",
+      "La inmortalidad es más antigua que el destino."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 88,
+    "nombre": "ÌRÒSÙN ÌKÁ",
+    "titulo": "ÌRÒSÙN ÌKÁ – ÈRÒ MÁ SÙN KÁ",
+    "familia": "ÌRÒSÙN",
+    "esMeji": false,
+    "refranes": [
+      "El que mira menos ve.",
+      "El esfuerzo conquista montañas."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 89,
+    "nombre": "ÌRÒSÙN ÒTÚRÚPÒN",
+    "titulo": "ÌRÒSÙN ÒTÚRÚPÒN – ÌRÒSÙN ÌJÁŞÈ – ÌRÒSÙN ÈTÙTÙ – ÌRÒSÙN TÙTÙ (ÌRÒSÙN FRESCO)",
+    "familia": "ÌRÒSÙN",
+    "esMeji": false,
+    "refranes": [
+      "La mujer vanidosa es como un narigón de oro en la nariz de un buey.",
+      "Si a la caldera se le sale el agua, apaga la candela."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 90,
+    "nombre": "ÌRÒSÙN ÒŞÈ",
+    "titulo": "ÌRÒSÙN ÒŞÈ - ÌRÒSÙN OŞÓ - ÌRÒSÙN EPÉRÉ",
+    "familia": "ÌRÒSÙN",
+    "esMeji": false,
+    "refranes": [
+      "Un solo hombre salva a un pueblo.",
+      "La muerte está dando vueltas buscando a quien coger."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 91,
+    "nombre": "ÌRÒSÙN ÒFÚN",
+    "titulo": "ÌRÒSÙN ÒFÚN – ÌRÒSÙN ÀFÍN",
+    "familia": "ÌRÒSÙN",
+    "esMeji": false,
+    "refranes": [
+      "Ya el enfermo y el sano se curaron.",
+      "Póngale cadena al perro para que la arrastre."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 92,
+    "nombre": "ÒWÒNRÍN SOGBÈ",
+    "titulo": "ÒWÒNRÍN SOGBÈ - ÒWÒNRÍN OGBÈ (122)",
+    "familia": "ÒWÒNRÍN",
+    "esMeji": false,
+    "refranes": [
+      "En sacar agua con canasta.",
+      "El que come huevos no piensa en el dolor que le dio la gallina."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 93,
+    "nombre": "ÒWÒNRÍN ÒYÈKÚ",
+    "titulo": "ÒWÒNRÍN ÒYÈKÚ - ÒWÒNRÍN SORÍ YÈKÚ",
+    "familia": "ÒWÒNRÍN",
+    "esMeji": false,
+    "refranes": [
+      "El que da comida a un hambriento alimenta su corazón.",
+      "Si el viento sopla hace lanzar las hojas de derecha izquierda."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 94,
+    "nombre": "ÒWÒNRÍN ÌWÒRÌ",
+    "titulo": "ÒWÒNRÍN ÌWÒRÌ - ÒWÒNRÍN TÁ NŞE ELÀ – ÒWÒNRÍN RÈRÈ",
+    "familia": "ÒWÒNRÍN",
+    "esMeji": false,
+    "refranes": [
+      "No se puede atar un caballo con una brizna de hierba.",
+      "Las raíces de Ifá son amargas, pero sus frutos son dulces."
+    ],
+    "totalRefranes": 7
+  },
+  {
+    "orden": 95,
+    "nombre": "ÒWÒNRÍN ÒDÍ",
+    "titulo": "ÒWÒNRÍN ÒDÍ – ÒWÒNRÍN ŞIDIN",
+    "familia": "ÒWÒNRÍN",
+    "esMeji": false,
+    "refranes": [
+      "El perfume es el espíritu de las flores.",
+      "Hay que hacer por quien hace por otros."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 96,
+    "nombre": "ÒWÒNRÍN ÒBÀRÀ",
+    "titulo": "ÒWÒNRÍN ÒBÀRÀ – ÒWÒNRÍN PÀLÀBÁ",
+    "familia": "ÒWÒNRÍN",
+    "esMeji": false,
+    "refranes": [
+      "Usted ha comprado soga para su pescuezo.",
+      "Cuando no tenemos para dar nadie nos visita."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 97,
+    "nombre": "ÒWÒNRÍN ÒKÀNRÀN",
+    "titulo": "ÒWÒNRÍN ÒKÀNRÀN – ÒWÒNRÍN POKON",
+    "familia": "ÒWÒNRÍN",
+    "esMeji": false,
+    "refranes": [
+      "Hay un día de risa y otro de llanto.",
+      "Hay un día de llanto y otro de alegría."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 98,
+    "nombre": "ÒWÒNRÍN ÌRÒSÙN",
+    "titulo": "ÒWÒNRÍN ÌRÒSÙN – ÒWÒNRÍN AMÒSÙN",
+    "familia": "ÒWÒNRÍN",
+    "esMeji": false,
+    "refranes": [
+      "Si usted no se quiere no puede querer a los demás.",
+      "Un bàbálawo lleno de poder es menos poderoso que un Orisha."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 99,
+    "nombre": "ÒWÒNRÍN ÒGÚNDÁ",
+    "titulo": "ÒWÒNRÍN ÒGÚNDÁ – ÒWÒNRÍN ÌN DÁGBÓN – ÒWÒRÍN EGÚNTÁN",
+    "familia": "ÒWÒNRÍN",
+    "esMeji": false,
+    "refranes": [
+      "Uno tira la piedra y un pueblo carga la culpa.",
+      "Por una mujer se perdió el Igbodu."
+    ],
+    "totalRefranes": 6
+  },
+  {
+    "orden": 100,
+    "nombre": "ÒWÒNRÍN ÒSÁ",
+    "titulo": "ÒWÒNRÍN ÒSÁ – ÒWÒNRÍN WÒSÁ – ÒWÒNRÍN ASÉYÌN",
+    "familia": "ÒWÒNRÍN",
+    "esMeji": false,
+    "refranes": [
+      "Acostarse y levantarse temprano, hacen la salud del hombre.",
+      "Es una falta de respeto que permitan al manígüero entrar en taparrabos al pueblo."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 101,
+    "nombre": "ÒWÒNRÍN ÒTURA",
+    "titulo": "ÒWÒNRÍN ÒTURA – ÒWÒNRÍN ELÉJÌGBÒ – ÒWÒNRÍN ALÀÁKÉTU",
+    "familia": "ÒWÒNRÍN",
+    "esMeji": false,
+    "refranes": [
+      "Al mejor escribano se le va un borrón.",
+      "El que tenga miedo que se compre un perro."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 102,
+    "nombre": "ÒWÒNRÍN ÌRÈTÈ",
+    "titulo": "ÒWÒNRÍN ÌRÈTÈ – ÒWÒNRÍN BIRÈTÈ",
+    "familia": "ÒWÒNRÍN",
+    "esMeji": false,
+    "refranes": [
+      "El pollón pica al gallo por culpa de la gallina.",
+      "Camarón que se duerme se lo lleva la corriente."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 103,
+    "nombre": "ÒWÒNRÍN ÌKÁ",
+    "titulo": "ÒWÒNRÍN ÌKÁ – ÒWÒNRÍN WÒKÁ – ÒWÒNRÍN ŞÌKÀ - ÒWÒNRÍN OJÓŞÈ - ÒWÒNRÍN ÒKÀ ERINSIJA",
+    "familia": "ÒWÒNRÍN",
+    "esMeji": false,
+    "refranes": [
+      "Por la puerta lo mismo entra lo bueno que lo malo.",
+      "Si no escuchas los consejos de tus padres los troncos del camino se lo darán."
+    ],
+    "totalRefranes": 9
+  },
+  {
+    "orden": 104,
+    "nombre": "ÒWÒNRÍN ÒTÚRÚPÒN",
+    "titulo": "ÒWÒNRÍN ÒTÚRÚPÒN – ÒWÒNRÍN BÀTÚRÚPÒN",
+    "familia": "ÒWÒNRÍN",
+    "esMeji": false,
+    "refranes": [
+      "El bollo hala más que un buey.",
+      "Más hala un bollo y dos tetas que cien carretas."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 105,
+    "nombre": "ÒWÒNRÍN ÒŞÈ",
+    "titulo": "ÒWÒNRÍN ÒŞÈ - ÒWÒNRÍN WÒŞÈ - ÒWÒNRÍN WEŞÉ (ÒWÒNRÍN LAVA LOS PIES)",
+    "familia": "ÒWÒNRÍN",
+    "esMeji": false,
+    "refranes": [
+      "Cuando no está preso lo andan buscando."
+    ],
+    "totalRefranes": 1
+  },
+  {
+    "orden": 106,
+    "nombre": "ÒWÒNRÍN ÒFÚN",
+    "titulo": "ÒWÒNRÍN ÒFÚN - ÒWÒNRÍN WÒFÚN - ÒWÒNRÍN FÚ",
+    "familia": "ÒWÒNRÍN",
+    "esMeji": false,
+    "refranes": [
+      "Nadie sabe dónde está el corazón del ñame hasta que no lo pica.",
+      "Dios en el cielo y yo en la tierra y yo aquí con mi saber hecho afuera todo lo malo y acabó con ellos."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 107,
+    "nombre": "ÒBÀRÀ OGBÈ",
+    "titulo": "ÒBÀRÀ OGBÈ – ÒBÀRÀ ABOGBÈ (77)",
+    "familia": "ÒBÀRÀ",
+    "esMeji": false,
+    "refranes": [
+      "El respeto trae respeto.",
+      "Las paredes tiene oídos."
+    ],
+    "totalRefranes": 6
+  },
+  {
+    "orden": 108,
+    "nombre": "ÒBÀRÀ ÒYÈKÚ",
+    "titulo": "ÒBÀRÀ ÒYÈKÚ",
+    "familia": "ÒBÀRÀ",
+    "esMeji": false,
+    "refranes": [
+      "Zapatero a su zapato."
+    ],
+    "totalRefranes": 1
+  },
+  {
+    "orden": 109,
+    "nombre": "ÒBÀRÀ ÌWÒRÌ",
+    "titulo": "ÒBÀRÀ ÌWÒRÌ – ÒBÀRÀ KORÌ – ÒBÀRÀ AKÓYÈ",
+    "familia": "ÒBÀRÀ",
+    "esMeji": false,
+    "refranes": [
+      "En el mundo no ambiciones lo que no mereces",
+      "el dinero puede ensuciar el carácter de una persona."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 110,
+    "nombre": "ÒBÀRÀ ÒDÍ",
+    "titulo": "ÒBÀRÀ ÒDÍ – ÒBÀRÀ DILÁ",
+    "familia": "ÒBÀRÀ",
+    "esMeji": false,
+    "refranes": [
+      "El ratón no mata al gato.",
+      "Dos casas que no sean contiguas difícilmente cogen fuego."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 111,
+    "nombre": "ÒBÀRÀ ÒKÀNRÀN",
+    "titulo": "ÒBÀRÀ ÒKÀNRÀN",
+    "familia": "ÒBÀRÀ",
+    "esMeji": false,
+    "refranes": [
+      "El capricho es la perdición de todos.",
+      "El que no oye consejos, no llega a viejo."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 112,
+    "nombre": "ÒBÀRÀ ÌRÒSÙN",
+    "titulo": "ÒBÀRÀ ÌRÒSÙN – ÒBÀRÀ KOSO",
+    "familia": "ÒBÀRÀ",
+    "esMeji": false,
+    "refranes": [
+      "Virtud hay una, maldades muchas."
+    ],
+    "totalRefranes": 1
+  },
+  {
+    "orden": 113,
+    "nombre": "ÒBÀRÀ ÒWÒNRÍN",
+    "titulo": "ÒBÀRÀ ÒWÒNRÍN",
+    "familia": "ÒBÀRÀ",
+    "esMeji": false,
+    "refranes": [
+      "El pájaro Agbè tiene la voz de quien ejecuta, el pájaro Alùkò tiene la voz del veneno, Òbàrà Òwònrìn tiene la voz que dice yo haré mal, yo haré mal."
+    ],
+    "totalRefranes": 1
+  },
+  {
+    "orden": 114,
+    "nombre": "ÒBÀRÀ ÒGÚNDÁ",
+    "titulo": "ÒBÀRÀ ÒGÚNDÁ – ÒBÀRÀ KÚYAN",
+    "familia": "ÒBÀRÀ",
+    "esMeji": false,
+    "refranes": [
+      "Si no quieres caldo, tres tasas.",
+      "El que la tiene adentro es el que se menea."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 115,
+    "nombre": "ÒBÀRÀ ÒSÁ",
+    "titulo": "ÒBÀRÀ ÒSÁ",
+    "familia": "ÒBÀRÀ",
+    "esMeji": false,
+    "refranes": [
+      "Está loco o se hace el loco.",
+      "La paloma usa sus dos alas para atraer la prosperidad a la casa."
+    ],
+    "totalRefranes": 6
+  },
+  {
+    "orden": 116,
+    "nombre": "ÒBÀRÀ ÒTURA",
+    "titulo": "ÒBÀRÀ ÒTURA – ÒBÀRÀ KUSEJÓ (ÒBÀRÀ MUERE EN UN CASO JUDICIAL)",
+    "familia": "ÒBÀRÀ",
+    "esMeji": false,
+    "refranes": [
+      "Nadie puede ser juez y parte.",
+      "El halcón no puede dañar un caracol; todo lo que él puede hacer es mirarlo con su mirada."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 117,
+    "nombre": "ÒBÀRÀ ÌRÈTÈ",
+    "titulo": "ÒBÀRÀ ÌRÈTÈ – ÒBÀRÀ RETE",
+    "familia": "ÒBÀRÀ",
+    "esMeji": false,
+    "refranes": [
+      "Cuando la verdad llega, la mentira agacha la cabeza.",
+      "Respeta para ser respetado."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 118,
+    "nombre": "ÒBARÀ ÌKÁ",
+    "titulo": "ÒBARÀ ÌKÁ – ÒBÀRÀ IKÁSIKÁ",
+    "familia": "ÒBÀRÀ",
+    "esMeji": false,
+    "refranes": [
+      "En la tierra no hay justicia divina.",
+      "El pie del rey está extendido; el pie del rey es mundial."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 119,
+    "nombre": "ÒBÀRÀ ÒTÚRÚPÒN",
+    "titulo": "ÒBÀRÀ ÒTÚRÚPÒN – ÒBÀRÀ TUNBUN",
+    "familia": "ÒBÀRÀ",
+    "esMeji": false,
+    "refranes": [
+      "De fracaso en fracaso por porfiado.",
+      "Si golpeas un palo contra otro escucharás su sonido."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 120,
+    "nombre": "ÒBÀRÀ ÒŞÉ",
+    "titulo": "ÒBÀRÀ ÒŞÉ – ÒBÀRÀ MOROŞE - ÒBÀRÀ ŞEPE",
+    "familia": "ÒBÀRÀ",
+    "esMeji": false,
+    "refranes": [
+      "Primero pulla, después injuria.",
+      "Entró de aprendiz y quiere quedarse de maestro."
+    ],
+    "totalRefranes": 11
+  },
+  {
+    "orden": 121,
+    "nombre": "ÒBÀRÀ ÒFÚN",
+    "titulo": "ÒBÀRÀ ÒFÚN",
+    "familia": "ÒBÀRÀ",
+    "esMeji": false,
+    "refranes": [
+      "Uno toma el purgante y a otro le hacen la operación.",
+      "La gran serpiente se arrastra a pesar de su edad madura."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 122,
+    "nombre": "ÒKÀNRÀN OGBÈ",
+    "titulo": "ÒKÀNRÀN OGBÈ - ÒKÀNRÀN SODÈ",
+    "familia": "ÒKÀNRÀN",
+    "esMeji": false,
+    "refranes": [
+      "Lo que se sabe no se pregunta.",
+      "Mira, oye y calla."
+    ],
+    "totalRefranes": 11
+  },
+  {
+    "orden": 123,
+    "nombre": "ÒKÀNRÀN ÒYÈKÚ",
+    "titulo": "ÒKÀNRÀN ÒYÈKÚ",
+    "familia": "ÒKÀNRÀN",
+    "esMeji": false,
+    "refranes": [
+      "Confórmese come lo que Dios le da.",
+      "La mucha candela, Yemayá la apaga con agua."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 124,
+    "nombre": "ÒKÀRÀN ÌWÒRÌ",
+    "titulo": "ÒKÀRÀN ÌWÒRÌ – ÒKÀNRÀN JI O",
+    "familia": "ÒKÀNRÀN",
+    "esMeji": false,
+    "refranes": [
+      "El que ají pica es porque ají come.",
+      "Hágase muerto a ver el entierro que le hacen."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 125,
+    "nombre": "ÒKÀNRÀN ÒDÍ",
+    "titulo": "ÒKÀNRÀN ÒDÍ – ÒKÀNRÀN NKÀNDIN",
+    "familia": "ÒKÀNRÀN",
+    "esMeji": false,
+    "refranes": [
+      "Cada uno con su cada cual.",
+      "El que no va por camino conocido, retrocede y encuentra los demás cerrados."
+    ],
+    "totalRefranes": 6
+  },
+  {
+    "orden": 126,
+    "nombre": "ÒKÀNRÀN ÒBÀRÀ",
+    "titulo": "ÒKÀNRÀN ÒBÀRÀ",
+    "familia": "ÒKÀNRÀN",
+    "esMeji": false,
+    "refranes": [
+      "La suerte y la desgracia en la calle tienen quien la cuide.",
+      "El caballo no puede encontrar su camino en el monte."
+    ],
+    "totalRefranes": 7
+  },
+  {
+    "orden": 127,
+    "nombre": "ÒKÀNRÀN ÌRÒSÙN",
+    "titulo": "ÒKÀNRÀN ÌRÒSÙN – ÒKÀNRÀN ROSO – ÒBÀRÀ KOSÙN (FROTA EL OSÙN) – ÒBÀRÀ KÚNSÚN (ÒBÀRÀ NO DUERME)",
+    "familia": "ÒKÀNRÀN",
+    "esMeji": false,
+    "refranes": [
+      "A la tierra que fueras hacer lo que vieras.",
+      "El que mucho habla mucho hierra."
+    ],
+    "totalRefranes": 7
+  },
+  {
+    "orden": 128,
+    "nombre": "ÒKÀNRÀN ÒWÒNRÍN",
+    "titulo": "ÒKÀNRÀN ÒWÒNRÍN",
+    "familia": "ÒKÀNRÀN",
+    "esMeji": false,
+    "refranes": [
+      "Donde se destapa la verdad, se descubre la mentira.",
+      "En la guerra el que duerme pierde."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 129,
+    "nombre": "ÒKÀNRÀN ÒGÚNDÁ",
+    "titulo": "ÒKÀNRÀN ÒGÚNDÁ – ÒKÀNRÀN KÚYÀN – ÒKÀNRÀN EGÚNTÁN",
+    "familia": "ÒKÀNRÀN",
+    "esMeji": false,
+    "refranes": [
+      "La candela derrite la cadena.",
+      "Lo negro se destiñe y lo blanco se ensucia."
+    ],
+    "totalRefranes": 7
+  },
+  {
+    "orden": 130,
+    "nombre": "ÒKÀNRÀN ÒSÁ",
+    "titulo": "ÒKÀNRÀN ÒSÁ",
+    "familia": "ÒKÀNRÀN",
+    "esMeji": false,
+    "refranes": [
+      "Se hace el bobo para bien y para mal.",
+      "La muerte de uno es la vida de otro."
+    ],
+    "totalRefranes": 9
+  },
+  {
+    "orden": 131,
+    "nombre": "ÒKÀNRÀN ÒTURA",
+    "titulo": "ÒKÀNRÀN ÒTURA – ÒKÀNRÀN TURALE – ÒKÀNRÀN FOGERO",
+    "familia": "ÒKÀNRÀN",
+    "esMeji": false,
+    "refranes": [
+      "La comida entra con buen color y sale apestosa.",
+      "Pólvora salva y pólvora mata."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 132,
+    "nombre": "ÒKÀNRÀN WETE",
+    "titulo": "ÒKÀNRÀN WETE – ÒKÀNRÀN ÌRÈTÈ – ÒKÀNRÀN ATÈ",
+    "familia": "ÒKÀNRÀN",
+    "esMeji": false,
+    "refranes": [
+      "Menéalo que tiene la azúcar abajo.",
+      "Todos los pájaros comen arroz y el Totí carga la fama."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 133,
+    "nombre": "ÒKÀNRÀN ÌKÁ",
+    "titulo": "ÒKÀNRÀN ÌKÁ – O KANNAKANNA",
+    "familia": "ÒKÀNRÀN",
+    "esMeji": false,
+    "refranes": [
+      "El canto de la guataca convierte al monte en comida.",
+      "El que mal hace para sí hace."
+    ],
+    "totalRefranes": 8
+  },
+  {
+    "orden": 134,
+    "nombre": "ÒKÀNRÀN ÒTÚRÚPÒN",
+    "titulo": "ÒKÀNRÀN ÒTÚRÚPÒN",
+    "familia": "ÒKÀNRÀN",
+    "esMeji": false,
+    "refranes": [
+      "Ayer maravillas fui y hoy sombra de mi no soy.",
+      "Cuanto más tiene más quiere."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 135,
+    "nombre": "ÒKÀNRÀN ÒŞÉ",
+    "titulo": "ÒKÀNRÀN ÒŞÉ",
+    "familia": "ÒKÀNRÀN",
+    "esMeji": false,
+    "refranes": [
+      "Fue por lana y salió pelado.",
+      "El comilón la paga comiendo."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 136,
+    "nombre": "ÒKÀNRÀN ÒFÚN",
+    "titulo": "ÒKÀNRÀN ÒFÚN – ÒKÀNRÀN DÚÚRÚ",
+    "familia": "ÒKÀNRÀN",
+    "esMeji": false,
+    "refranes": [
+      "El que mucho abarca un aprieta.",
+      "Dale de comer al mendigo cuando no tengas con que pagar."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 137,
+    "nombre": "ÒGÚNDÁ ABÈDÉ",
+    "titulo": "ÒGÚNDÁ ABÈDÉ – ÒGÚNDÁ S’ORÍ IRE FOGBÈ – ÒGÚNDÁ BÈDÉ – ÒGÚNDÁ EGBO (ÒGÚNDÁ HIERE CON CUCHILLA) (137)",
+    "familia": "ÒGÚNDÁ",
+    "esMeji": false,
+    "refranes": [
+      "Un solo hombre con la ayuda de Ifá, puede retar a 30 hombres a luchar y vencerlos.",
+      "Lo que no se ve hoy se ve mañana."
+    ],
+    "totalRefranes": 13
+  },
+  {
+    "orden": 138,
+    "nombre": "ÒGÚNDÁ ÒYÈKÚ",
+    "titulo": "ÒGÚNDÁ ÒYÈKÚ – ÒGÚNDÁ ÀÌKÚ",
+    "familia": "ÒGÚNDÁ",
+    "esMeji": false,
+    "refranes": [
+      "En la confianza está el peligro.",
+      "Vivir de ilusiones para morir de desengaño."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 139,
+    "nombre": "ÒGÚNDÁ ÌWÒRÌ",
+    "titulo": "ÒGÚNDÁ ÌWÒRÌ – ÒGÚNDÁ ÀDÓ – ÒGÚNDÁ LÀWÒRÌ (139)",
+    "familia": "ÒGÚNDÁ",
+    "esMeji": false,
+    "refranes": [
+      "Árbol que se poda retoña.",
+      "El sueño de un perro nunca llega a nada."
+    ],
+    "totalRefranes": 8
+  },
+  {
+    "orden": 140,
+    "nombre": "ÒGÚNDÁ ÒDÍ",
+    "titulo": "ÒGÚNDÁ ÒDÍ – ÒGÚNDÁDÌÍ – ÒGÚNDÁ GEDII IGBIN (ROMPE EL CARACOL PARA TRANQUILIDAD)",
+    "familia": "ÒGÚNDÁ",
+    "esMeji": false,
+    "refranes": [
+      "El cuchillo destruye su casa y piensa que destruye la ajena.",
+      "Cuando el gallo canta de algo avisa."
+    ],
+    "totalRefranes": 7
+  },
+  {
+    "orden": 141,
+    "nombre": "ÒGÚNDÁ ÒBÀRÀ",
+    "titulo": "ÒGÚNDÁ ÒBÀRÀ",
+    "familia": "ÒGÚNDÁ",
+    "esMeji": false,
+    "refranes": [
+      "No hay Lázaro sin Caridad.",
+      "Dos aves no se mueren a través de la lucha."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 142,
+    "nombre": "ÒGÚNDÁ ÒKÀNRÀN",
+    "titulo": "ÒGÚNDÁ ÒKÀNRÀN – ÒGÚNDÁ KÓ",
+    "familia": "ÒGÚNDÁ",
+    "esMeji": false,
+    "refranes": [
+      "Usted corre y no sabe por qué.",
+      "Cuando se usa la tarralla, el pez cae en la trampa."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 143,
+    "nombre": "ÒGÚNDÁ ÌRÒSÙN",
+    "titulo": "ÒGÚNDÁ ÌRÒSÙN – ÒGÚNDÁ KÓ LOSÚN – ÒGÚNDÁ FÉJÈ KUNLÉ ÌRÒSÙN (ÒGÚNDÁ FROTA CON SANGRE LA CASA DE ÌRÒSÙN) – ÒGÚNDÁ ÈJÉ TA SÓRÓ (ÒGÚNDÁ HACE ESCURRIR LA SANGRA COPIOSAMENTE).",
+    "familia": "ÒGÚNDÁ",
+    "esMeji": false,
+    "refranes": [
+      "La burla con burla se paga.",
+      "No por viejo, pellejo."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 144,
+    "nombre": "ÒGÚNDÁ ÒWÒNRÍN",
+    "titulo": "ÒGÚNDÁ ÒWÒNRÍN – ÒGÚNDÁ LERIN – ÒGÚNDÁDÉRIN ÌN",
+    "familia": "ÒGÚNDÁ",
+    "esMeji": false,
+    "refranes": [
+      "Vísteme despacio que voy de prisa.",
+      "El hombre que sabe no habla y el que habla no sabe."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 145,
+    "nombre": "ÒGÚNDÁ ÒSÁ",
+    "titulo": "ÒGÚNDÁ ÒSÁ – ÒGÚNDÁ MÀSAÁ (ÒGÚNDÁ NO TEME)",
+    "familia": "ÒGÚNDÁ",
+    "esMeji": false,
+    "refranes": [
+      "En la unión está la fuerza.",
+      "La tiñosa sabe donde amanece, pero no donde anochece."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 146,
+    "nombre": "ÒGÚNDÁ ÒTURA",
+    "titulo": "ÒGÚNDÁ ÒTURA – ÒGÚNDÁ TETURA – ÒGÚNDÁ TÀSÍÁ",
+    "familia": "ÒGÚNDÁ",
+    "esMeji": false,
+    "refranes": [
+      "Dios aprieta pero no ahoga.",
+      "Lento pero aplastante."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 147,
+    "nombre": "ÒGÚNDÁ ÀKETÉ",
+    "titulo": "ÒGÚNDÁ ÀKETÉ – ÒGÚNDÁ KETÈ",
+    "familia": "ÒGÚNDÁ",
+    "esMeji": false,
+    "refranes": [
+      "El que imita fracasa",
+      "El que confió su secreto a otro, se hizo esclavo de él."
+    ],
+    "totalRefranes": 9
+  },
+  {
+    "orden": 148,
+    "nombre": "ÒGÚNDÁ ÌKÁ",
+    "titulo": "ÒGÚNDÁ ÌKÁ – ÒGÚNDÁ KÀÁ",
+    "familia": "ÒGÚNDÁ",
+    "esMeji": false,
+    "refranes": [
+      "El tirano no necesita enojarse, su flecha siempre hará más daño que su cólera.",
+      "La gallina que engorda con montones de basura, tiene una vida asegurada."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 149,
+    "nombre": "ÒGÚNDÁ ÒTÚRÚPÒN",
+    "titulo": "ÒGÚNDÁ ÒTÚRÚPÒN – ÒGÚNDÁ BÀTÚRÚPÒN",
+    "familia": "ÒGÚNDÁ",
+    "esMeji": false,
+    "refranes": [
+      "Clavo bien enterrado trabajo cuesta sacarlo.",
+      "Perro lleno se lame contento."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 150,
+    "nombre": "ÒGÚNDÁ ÒŞÉ",
+    "titulo": "ÒGÚNDÁ ÒŞÉ – ÒGÚNDÁ ŞÉ",
+    "familia": "ÒGÚNDÁ",
+    "esMeji": false,
+    "refranes": [
+      "El propone, Dios dispone.",
+      "La cosa más importante es hablar sin equivocarse."
+    ],
+    "totalRefranes": 13
+  },
+  {
+    "orden": 151,
+    "nombre": "ÒGÚNDÁ ÒFÚN",
+    "titulo": "ÒGÚNDÁ ÒFÚN - ÒGÚNDÁ FÚ",
+    "familia": "ÒGÚNDÁ",
+    "esMeji": false,
+    "refranes": [
+      "Para siete vicios, siete virtudes.",
+      "En el pueblo de los ciegos el que tiene un solo ojo es Rey."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 152,
+    "nombre": "ÒSÁLOGBÈ",
+    "titulo": "ÒSÁLOGBÈ – ÒSÁ ELÉJÈ – ÒSÁLÚFOGBEJO – ÒSÁ’GBÈ (152)",
+    "familia": "ÒSÁ",
+    "esMeji": false,
+    "refranes": [
+      "Después de frita la manteca vamos a ver los chicharrones que quedan.",
+      "La babosa que baila, no falta a su casa."
+    ],
+    "totalRefranes": 6
+  },
+  {
+    "orden": 153,
+    "nombre": "ÒSÁ ÒYÈKÚ",
+    "titulo": "ÒSÁ ÒYÈKÚ",
+    "familia": "ÒSÁ",
+    "esMeji": false,
+    "refranes": [
+      "Tres cartas sobre la mesa, revolución de amores.",
+      "Lo que no se riega no crece."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 154,
+    "nombre": "ÒSÁ ÌWÒRÌ",
+    "titulo": "ÒSÁ ÌWÒRÌ – ÒSÁ WÒÓ ÌWÒRÌ WÒÓ",
+    "familia": "ÒSÁ",
+    "esMeji": false,
+    "refranes": [
+      "El tiempo es como el venado de ágiles patas.",
+      "A los saludables los reclaman, a los enfermos los abandonan."
+    ],
+    "totalRefranes": 11
+  },
+  {
+    "orden": 155,
+    "nombre": "ÒSÁ ÒDÍ",
+    "titulo": "ÒSÁ ÒDÍ",
+    "familia": "ÒSÁ",
+    "esMeji": false,
+    "refranes": [
+      "Dos narizones no se pueden besar.",
+      "El huevo que el perro no puede tragar, la gallina lo puede picar."
+    ],
+    "totalRefranes": 8
+  },
+  {
+    "orden": 156,
+    "nombre": "ÒSÁ ÒBÀRÀ",
+    "titulo": "ÒSÁ ÒBÀRÀ – ÒSÁ ŞÈPÉ",
+    "familia": "ÒSÁ",
+    "esMeji": false,
+    "refranes": [
+      "Dos carneros no beben agua de la misma fuente.",
+      "El que persiste vence."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 157,
+    "nombre": "ÒSÁ ÒKÀNRÀN",
+    "titulo": "ÒSÁ ÒKÀNRÀN",
+    "familia": "ÒSÁ",
+    "esMeji": false,
+    "refranes": [
+      "Lo que mal empieza, mal acaba.",
+      "Òsá Òkànràn es como el bollo de la mujer que cocina sin blumer"
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 158,
+    "nombre": "ÒSÁ ÌRÒSÙN",
+    "titulo": "ÒSÁ ÌRÒSÙN – ÒSÀ LEÈSUN – ÒSÁ ÈLÉJÉ (ÒSÁ PROPIETARIO DE LA SANGRE) – ÒSÁ ELÉPO (ÒSÁ DUEÑO DEL COROJO)",
+    "familia": "ÒSÁ",
+    "esMeji": false,
+    "refranes": [
+      "Lo que se ofrece constituye deudas.",
+      "Lo que se escribe no se borra."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 159,
+    "nombre": "ÒSÁ ÒWÒNRÍN",
+    "titulo": "ÒSÁ ÒWÒNRÍN – ÒSÁ LONI – ÒSÁ ONÍLÈSUN",
+    "familia": "ÒSÁ",
+    "esMeji": false,
+    "refranes": [
+      "Cuando veas al caído no le des la mano, dale con el pie.",
+      "Mire su casa antes que la ajena."
+    ],
+    "totalRefranes": 6
+  },
+  {
+    "orden": 160,
+    "nombre": "ÒSÁ ÒGÚNDÁ",
+    "titulo": "ÒSÁ ÒGÚNDÁ – ÒSÁGÙN ÙN LÈJÀ – ÒSÁ’GÚNDÁ",
+    "familia": "ÒSÁ",
+    "esMeji": false,
+    "refranes": [
+      "Guerra con vivos es mala, con muertos peor.",
+      "Si tú tienes un gran arroyo debes darle de comer al arroyo."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 161,
+    "nombre": "ÒSÁ ÒTURA",
+    "titulo": "ÒSÁ ÒTURA – ÒSÁ ÀWURÉ – ÒSÁ ALÁWO",
+    "familia": "ÒSÁ",
+    "esMeji": false,
+    "refranes": [
+      "Tanto tienes, tanto vales.",
+      "El que da lo que tiene a pedir se queda."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 162,
+    "nombre": "ÒSÁ ÌRÈTÈ",
+    "titulo": "ÒSÁ ÌRÈTÈ – ÒSÁ OLÓYÀN ÁN – ÒSÁ’RÈTÈ",
+    "familia": "ÒSÁ",
+    "esMeji": false,
+    "refranes": [
+      "La lluvia limpia la tierra pero, no se queda en la superficie.",
+      "Ríe y el mundo reirá contigo, llora y llorarás tú sólo."
+    ],
+    "totalRefranes": 8
+  },
+  {
+    "orden": 163,
+    "nombre": "ÒSÁ ÌKÁ",
+    "titulo": "ÒSÁ ÌKÁ – ÒSÁ KÀÁ",
+    "familia": "ÒSÁ",
+    "esMeji": false,
+    "refranes": [
+      "El que busca encuentra.",
+      "El plato que usted rompió, otro lo pagará."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 164,
+    "nombre": "ÒSÁ ÒTÚRÚPÒN",
+    "titulo": "ÒSÁ ÒTÚRÚPÒN",
+    "familia": "ÒSÁ",
+    "esMeji": false,
+    "refranes": [
+      "El culo le ganó a la cabeza.",
+      "La curiosidad cuesta la vida."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 165,
+    "nombre": "ÒSÁ ÒŞÉ",
+    "titulo": "ÒSÁ ÒŞÉ - ÒSÁ ŞÈPÉ",
+    "familia": "ÒSÁ",
+    "esMeji": false,
+    "refranes": [
+      "Toda persona es digna de respeto.",
+      "Si no sabes con la ley que se vive en este mundo, tienes que ir a vivir al otro."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 166,
+    "nombre": "ÒSÁ ÒFÚN",
+    "titulo": "ÒSÁ ÒFÚN – ÒSÁ FÙN ÚN",
+    "familia": "ÒSÁ",
+    "esMeji": false,
+    "refranes": [
+      "En la confianza está el peligro.",
+      "El brinca el camino de la muerte y se entierra en la vaina de la espada."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 167,
+    "nombre": "ÒTURA ONIKO",
+    "titulo": "ÒTURA ONIKO – ÒTURA ORÍKÒ – ÒTURA ORÍ IRE – ÒTURA ÌFÀ – ÒTURA OLÓJÓ (PROPIETARIO DE LA LLUVIA) (167)",
+    "familia": "ÒTURA",
+    "esMeji": false,
+    "refranes": [
+      "El hierro quiere porfiar con la candela.",
+      "El sol sale para todos menos para usted."
+    ],
+    "totalRefranes": 6
+  },
+  {
+    "orden": 168,
+    "nombre": "ÒTURA YEPIN",
+    "titulo": "ÒTURA YEPIN – ÒTURA ÒYÈKÚ – ÒTURA ÀIKÚ",
+    "familia": "ÒTURA",
+    "esMeji": false,
+    "refranes": [
+      "El buey que no tiene rabo, Dios le espanta las moscas.",
+      "Más sabe el diablo por viejo que por diablo."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 169,
+    "nombre": "OTÚA OLONWO",
+    "titulo": "OTÚA OLONWO – ÒTURA POMPEIYÉ – ÒTURA WÓ – ÒTURA ÌWÒRÌ",
+    "familia": "ÒTURA",
+    "esMeji": false,
+    "refranes": [
+      "Palabras que se lleva el viento.",
+      "No debemos beber una sopa caliente a causa del hambre."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 170,
+    "nombre": "ÒTURA ÒDÍ",
+    "titulo": "ÒTURA ÒDÍ – ÒTURA ALÁDÌN ÍN – ÒTURA LÁFÉNWÁ",
+    "familia": "ÒTURA",
+    "esMeji": false,
+    "refranes": [
+      "Cuando el gato no está en casa, los ratones forman fandango.",
+      "Es una ignorancia brutal, el que hace que el ratón rete a pelear al gato."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 171,
+    "nombre": "ÒTURA ÒBÀRÀ",
+    "titulo": "ÒTURA ÒBÀRÀ – ÒTURA RABA – ÒTURA ALÁRÀBÀ",
+    "familia": "ÒTURA",
+    "esMeji": false,
+    "refranes": [
+      "El saber mucho es malo."
+    ],
+    "totalRefranes": 1
+  },
+  {
+    "orden": 172,
+    "nombre": "ÒTURA TIKÚ",
+    "titulo": "ÒTURA TIKÚ – ÒTURA TÌKÙN – ÒTURA ÒKÀNRÀN",
+    "familia": "ÒTURA",
+    "esMeji": false,
+    "refranes": [
+      "El perro del hortelano ni come ni deja comer.",
+      "Los animales del bosque nunca cuestionan al leopardo."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 173,
+    "nombre": "ÒTURA ÌRÒSÙN",
+    "titulo": "ÒTURA ÌRÒSÙN – ÒTURA AMÓSÙN – ÒTURA OLÚPO – ÒTURA SOKÌN",
+    "familia": "ÒTURA",
+    "esMeji": false,
+    "refranes": [
+      "No traiciones a nadie que Dios todo lo ve.",
+      "Sólo Dios es justo."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 174,
+    "nombre": "ÒTURA ÒWÒNRÌN",
+    "titulo": "ÒTURA ÒWÒNRÌN – ÒTURA ALÁAKÉTU – ÒTURA ÌMÉLÉ – ÒTURA ÌFÀ",
+    "familia": "ÒTURA",
+    "esMeji": false,
+    "refranes": [
+      "Nosotros no nos conocemos en la oscuridad, pero nuestras voces si ayudan a conocernos.",
+      "Si un niño no conoce a su padre, la tierra no está derecha."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 175,
+    "nombre": "ÒTURA ÒGÚNDÁ",
+    "titulo": "ÒTURA ÒGÚNDÁ – ÒTURA NIRA – ÒTURA RERÁ – ÒTURA IRA – ÒTURA EGÚNTÁN",
+    "familia": "ÒTURA",
+    "esMeji": false,
+    "refranes": [
+      "Un perro bien alimentado no juega con un perro hambriento.",
+      "Cuando no hay nadie cerca, dos pueden pelear hasta la muerte."
+    ],
+    "totalRefranes": 6
+  },
+  {
+    "orden": 176,
+    "nombre": "ÒTURA ÒSÁ",
+    "titulo": "ÒTURA ÒSÁ – ÒTURA GÀSÁ",
+    "familia": "ÒTURA",
+    "esMeji": false,
+    "refranes": [
+      "La mujer es un güiro donde se rompen todos los güiros.",
+      "Nunca se sabe cuando una mujer peca, ni cuando se cae el millo."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 177,
+    "nombre": "ÒTURA ÌRÈTÈ",
+    "titulo": "ÒTURA ÌRÈTÈ – ÒTURA ITÌJÚ – ÒTURA REKA",
+    "familia": "ÒTURA",
+    "esMeji": false,
+    "refranes": [
+      "La lechuza chifló ayer y un niño se muere hoy, pero quién sabe como la muerte del niño le cause al pájaro.",
+      "Con una sola mano no se puede levantar una jícara llena a la cabeza."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 178,
+    "nombre": "ÒTURA ÌKÁ",
+    "titulo": "ÒTURA ÌKÁ – ÒTURA KUN KÁ – ÒTURA FÌNKÁ – ÒTURAGÙNKÁ",
+    "familia": "ÒTURA",
+    "esMeji": false,
+    "refranes": [
+      "La desobediencia cuesta la vida.",
+      "Perro tiene cuatro patas y coge un solo camino."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 179,
+    "nombre": "ÒTURA BATIE",
+    "titulo": "ÒTURA BATIE – ÒTURA ÒTÚRÚPÒN – ÒTURA ÈTÙTÙ – ÒTURA BÀTÚRÚPÒN – ÒTURA TUTU – ÒTURA BÀÁ LÍÉ",
+    "familia": "ÒTURA",
+    "esMeji": false,
+    "refranes": [
+      "La caridad ordenada nace de sí mismo.",
+      "Pagó los platos rotos."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 180,
+    "nombre": "ÒTURA BERE NKO SESE",
+    "titulo": "ÒTURA BERE NKO SESE – ÒTURA ÒŞÉ – ÒTURA T’ÒUN T’ÒŞÉ",
+    "familia": "ÒTURA",
+    "esMeji": false,
+    "refranes": [
+      "Las vicisitudes de la vida roban paz al alma.",
+      "Haz bien y no mires a quién."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 181,
+    "nombre": "ÒTURA ÒFÚN",
+    "titulo": "ÒTURA ÒFÚN – ÒTURA ADA KOYI – ÒTURA MEYE – ÒTURA ELÉFUN",
+    "familia": "ÒTURA",
+    "esMeji": false,
+    "refranes": [
+      "Estar sin amigos es estar pobre de veras.",
+      "Uno no puede decir ni en jarana que la madre se está muriendo."
+    ],
+    "totalRefranes": 7
+  },
+  {
+    "orden": 182,
+    "nombre": "ÌRÈTÈ NTELU",
+    "titulo": "ÌRÈTÈ NTELU – ÌRÈTÈ OGBÈ – ÌRÈTÈ ATENGBE – ÌRÈTÈGBÈ – ATÈGBÈ (182)",
+    "familia": "ÌRÈTÈ",
+    "esMeji": false,
+    "refranes": [
+      "El bledo fue suculento antes que lloviera.",
+      "Ela es hijo de una piedra en el agua y nosotros mismos nos volvemos piedra de la cual nos dio nacimiento Ela."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 183,
+    "nombre": "ÌRÈTÈ ÒYÈKÙ",
+    "titulo": "ÌRÈTÈ ÒYÈKÙ",
+    "familia": "ÌRÈTÈ",
+    "esMeji": false,
+    "refranes": [
+      "Mente sana en cuerpo sano."
+    ],
+    "totalRefranes": 1
+  },
+  {
+    "orden": 184,
+    "nombre": "ÌRÈTÈ JERUGBE",
+    "titulo": "ÌRÈTÈ JERUGBE – ÌRÈTÈ ÌWÒRÌ – ATÈPA ÌWÒRÌ – ÌRÈTÈ NJÈRÙ",
+    "familia": "ÌRÈTÈ",
+    "esMeji": false,
+    "refranes": [
+      "Ganancia ordinaria hace huecos en los bolsillos."
+    ],
+    "totalRefranes": 1
+  },
+  {
+    "orden": 185,
+    "nombre": "ÌRÈTÈ ÒDÍ",
+    "titulo": "ÌRÈTÈ ÒDÍ – ÌRÈTÈ TEDI – ÌRÈTÈ NTÈDÍ",
+    "familia": "ÌRÈTÈ",
+    "esMeji": false,
+    "refranes": [
+      "Si alguien te ha mordido te ha recordado que tienes dientes.",
+      "Al mismo que salves será tu verdugo."
+    ],
+    "totalRefranes": 8
+  },
+  {
+    "orden": 186,
+    "nombre": "ÌRÈTÈ ÀLÀÓ",
+    "titulo": "ÌRÈTÈ ÀLÀÓ – ÌRÈTÈ ÒBÀRÀ",
+    "familia": "ÌRÈTÈ",
+    "esMeji": false,
+    "refranes": [
+      "Ni el dinero se queda callado en ningún bolsillo, ni se queda sin castigo el daño que se hizo en esta vida.",
+      "Se va contento, se viene llorando."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 187,
+    "nombre": "ÌRÈTÈ KÁNLÚ",
+    "titulo": "ÌRÈTÈ KÁNLÚ – ÌRÈTÈ ÒKÀNRÀN",
+    "familia": "ÌRÈTÈ",
+    "esMeji": false,
+    "refranes": [
+      "Awo no engaña a Awo.",
+      "Cuando no pueden contigo, pueden con tu mujer."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 188,
+    "nombre": "ÌRÈTÈ LASÙN",
+    "titulo": "ÌRÈTÈ LASÙN – ÌRÈTÈ ÌRÒSÙN – ATE INÚ ILOSUN – ÌRÈTÈ NSÙN",
+    "familia": "ÌRÈTÈ",
+    "esMeji": false,
+    "refranes": [
+      "Todo el que quiera venir al mundo que venga, pero, no se quedará eterno.",
+      "Mira a los cuatro vientos y te salvarás."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 189,
+    "nombre": "ÌRÈTÈ ÒWÒNRÌN",
+    "titulo": "ÌRÈTÈ ÒWÒNRÌN – ÌRÈTÈ OLÓFÀ – ÌRÈTÈ OLOTA – ÌRÈTÈ ELEIYÉ – ÌRÈTÈ WON WON",
+    "familia": "ÌRÈTÈ",
+    "esMeji": false,
+    "refranes": [
+      "El espíritu viajero es el dolor de los padres.",
+      "El que imita fracasa."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 190,
+    "nombre": "ÌRÈTÈ KÚTÁN",
+    "titulo": "ÌRÈTÈ KÚTÁN – ÌRÈTÈ GUNRÉ – ÌRÈTÈ ÒGÚNDÁ – ÌRÈTÈ ÀÁYÁ – ÌRÈTÈ ODÚNJO – ATÈGBÓ – ÌRÈTÈ EGÚNTÁN",
+    "familia": "ÌRÈTÈ",
+    "esMeji": false,
+    "refranes": [
+      "Lo que la tierra da, la tierra se lo come.",
+      "Candil de la calle y oscuridad de su casa."
+    ],
+    "totalRefranes": 10
+  },
+  {
+    "orden": 191,
+    "nombre": "ÌRÈTÈ ANSA",
+    "titulo": "ÌRÈTÈ ANSA – ARÓTÈSÁ – AROTETANANSÁ – ÌRÈTÈ ÒSÁ",
+    "familia": "ÌRÈTÈ",
+    "esMeji": false,
+    "refranes": [
+      "La felicidad es ropa que se hace jirones.",
+      "Quién le debe a Baba que le pague."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 192,
+    "nombre": "ÌRÈTÈ SUKÁ",
+    "titulo": "ÌRÈTÈ SUKÁ – ÌRÈTÈ ESÈKAN OLÀ – ÌRÈTÈ OPÈRÉ – ÌRÈTÈ ÒTURÁ – ÌRÈTÈ ÒTÚN",
+    "familia": "ÌRÈTÈ",
+    "esMeji": false,
+    "refranes": [
+      "No pidas a otro lo que tú no eres capaz de cumplir.",
+      "La muerte no conoce a un adivino; el cielo no conoce a un médico."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 193,
+    "nombre": "ATEKÁ",
+    "titulo": "ATEKÁ – ÌRÈTÈ ÌKÁ",
+    "familia": "ÌRÈTÈ",
+    "esMeji": false,
+    "refranes": [
+      "No todo el mundo sabe jugar el juego del guacalote.",
+      "Muchas gentes están ciegas en sus propias limitaciones."
+    ],
+    "totalRefranes": 10
+  },
+  {
+    "orden": 194,
+    "nombre": "ÌRÈTÈ ÈTÙTÙ",
+    "titulo": "ÌRÈTÈ ÈTÙTÙ – ÌRÈTÈ BÀTÚRÚPÒN - ÌRÈTÈ ÒTÚRÚPÒN - ÌRÈTÈ TUTU",
+    "familia": "ÌRÈTÈ",
+    "esMeji": false,
+    "refranes": [
+      "El que come pescado debe estar bien con los Òrişà.",
+      "La serpiente pitón vive en la casa del padre y tiene su propio veneno en la boca."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 195,
+    "nombre": "ÌRÈTÈ ÒŞÉ",
+    "titulo": "ÌRÈTÈ ÒŞÉ – IRÙ EKÙN (LA COLA DEL LEOPARDO) – ÌRÈTÈ ALÁJE – ÌRÈTÈ OTUN – ÌRÈTÈ WÚNFA – ÌRÈTÈ FA – ÌRÈTÈ EKÚN PÌRÙNALE (EL LEOPARDO BATE EL SUELO CON LA COLA) – ÌRÈTÈ DUDU (ÌRÈTÈ EL NEGRO) – ÌRÈTÈ FA TÚTÚ TÚ YIN YIN (ÌRÈTÈ CUYA VIDA ES FRIA COMO EL GRANIZO)",
+    "familia": "ÌRÈTÈ",
+    "esMeji": false,
+    "refranes": [
+      "Cuando el bien da un paso el mal da 216.",
+      "El hombre que se tuerce es peor que la mierda."
+    ],
+    "totalRefranes": 8
+  },
+  {
+    "orden": 196,
+    "nombre": "ÌRÈTÈ FILE",
+    "titulo": "ÌRÈTÈ FILE – ATÈFÚN – ÌRÈTÈ ÒFÚN",
+    "familia": "ÌRÈTÈ",
+    "esMeji": false,
+    "refranes": [
+      "Nadie puede ser fácilmente juez de su propia conciencia.",
+      "Por todos los siglos de los siglos el mando no tiene fin."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 197,
+    "nombre": "ÌKÁ GBÈMI",
+    "titulo": "ÌKÁ GBÈMI – ÌKÁ OGBÈ",
+    "familia": "ÌKÁ",
+    "esMeji": false,
+    "refranes": [
+      "El comercio reúne a los pueblos y divide a los hombres.",
+      "La desobediencia es padre de la inocencia."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 198,
+    "nombre": "ÌKÁ OLOTA",
+    "titulo": "ÌKÁ OLOTA – ÌKÁ ÒYÈKÙ",
+    "familia": "ÌKÁ",
+    "esMeji": false,
+    "refranes": [
+      "Cuando el hombre nace comienza a morir.",
+      "Mueren unos para que nazcan otros."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 199,
+    "nombre": "ÌKÁ ÌWÒRÌ",
+    "titulo": "ÌKÁ ÌWÒRÌ – ÌKÁ AFEFE",
+    "familia": "ÌKÁ",
+    "esMeji": false,
+    "refranes": [
+      "Lo que haces con las manos lo desbaratas los pies.",
+      "El que esparció las cenizas es perseguido por las cenizas."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 200,
+    "nombre": "ÌKÁ’DÍ",
+    "titulo": "ÌKÁ’DÍ – ÌKÁ ÒDÍ",
+    "familia": "ÌKÁ",
+    "esMeji": false,
+    "refranes": [
+      "El taburete lo mismo acomoda culo gordo que flaco.",
+      "Hay cuchillos que cortan cuchillos."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 201,
+    "nombre": "ÌKÁ’BÀRÀ",
+    "titulo": "ÌKÁ’BÀRÀ – ÌKÁ ÒBÀRÀ",
+    "familia": "ÌKÁ",
+    "esMeji": false,
+    "refranes": [
+      "Te hicieron Rey y prosperaste y ahora con la brujería quieres que te hagan Dios.",
+      "La crueldad engendra crueldad."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 202,
+    "nombre": "ÌKÁ ÒKÀNRÀN",
+    "titulo": "ÌKÁ ÒKÀNRÀN",
+    "familia": "ÌKÁ",
+    "esMeji": false,
+    "refranes": [
+      "El hombre es lobo del hombre.",
+      "Cuando la suerte viene se va corriendo."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 203,
+    "nombre": "ÌKÁ ÌRÒSÙN",
+    "titulo": "ÌKÁ ÌRÒSÙN",
+    "familia": "ÌKÁ",
+    "esMeji": false,
+    "refranes": [
+      "La veleta que mueve el viento se mueve pero no se cae."
+    ],
+    "totalRefranes": 1
+  },
+  {
+    "orden": 204,
+    "nombre": "ÌKÁ HUNKO",
+    "titulo": "ÌKÁ HUNKO – ÌKÁ ÒWÒNRÍN",
+    "familia": "ÌKÁ",
+    "esMeji": false,
+    "refranes": [
+      "El odio es cariño.",
+      "Las personas malas no miden su conducta antes de actuar."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 205,
+    "nombre": "ÌKÁ KÚYÀN",
+    "titulo": "ÌKÁ KÚYÀN – ÌKÁ OLONKO – ÌKÁ ÒGÚNDÁ",
+    "familia": "ÌKÁ",
+    "esMeji": false,
+    "refranes": [
+      "En la conformidad está el triunfo.",
+      "El que persevera triunfo."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 206,
+    "nombre": "ÌKÁ ÒSÁ",
+    "titulo": "ÌKÁ ÒSÁ",
+    "familia": "ÌKÁ",
+    "esMeji": false,
+    "refranes": [
+      "El que se casa, casa quiere.",
+      "El plato que usted rompió, otro lo pagará."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 207,
+    "nombre": "ÌKÁ ALAPARO",
+    "titulo": "ÌKÁ ALAPARO – ÌKÁ PÀ ÈWURÉ – ÌKÁ ÒTURA",
+    "familia": "ÌKÁ",
+    "esMeji": false,
+    "refranes": [
+      "En la unión está la fuerza.",
+      "Divide y vencerás."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 208,
+    "nombre": "ÌKA RÈTÈ",
+    "titulo": "ÌKA RÈTÈ – ÌKÁ ÌRÈTÈ",
+    "familia": "ÌKÁ",
+    "esMeji": false,
+    "refranes": [
+      "El pez muere por la boca."
+    ],
+    "totalRefranes": 1
+  },
+  {
+    "orden": 209,
+    "nombre": "OFIKALE TÚRÚPÒN",
+    "titulo": "OFIKALE TÚRÚPÒN – ÌKÁ ÒTÚRÚPÒN",
+    "familia": "ÌKÁ",
+    "esMeji": false,
+    "refranes": [
+      "Cada uno es para sí mismo.",
+      "Eleva tu virtud en público con candela."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 210,
+    "nombre": "ÌKÁ SELA",
+    "titulo": "ÌKÁ SELA – ÌKÁ ÒŞÉ",
+    "familia": "ÌKÁ",
+    "esMeji": false,
+    "refranes": [
+      "Su palabra es una verdad como un templo.",
+      "La palabra de Ifá nunca cae el suelo, siempre hay una cabeza para recogerla."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 211,
+    "nombre": "ÌKÁ ÒFÚN",
+    "titulo": "ÌKÁ ÒFÚN – ÌKÁ FÚ",
+    "familia": "ÌKÁ",
+    "esMeji": false,
+    "refranes": [
+      "El que ríe último, ríe mejor.",
+      "A veces lo que no nos gusta es lo que tenemos que hacer."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 212,
+    "nombre": "ÒTÚRÚPÒN OGBÈ KAN WÁ",
+    "titulo": "ÒTÚRÚPÒN OGBÈ KAN WÁ (212) – ÒTÚRÚPÒN OGBÈ",
+    "familia": "ÒTÚRÚPÒN",
+    "esMeji": false,
+    "refranes": [
+      "La araña jamás afloja su tela.",
+      "El tigre después de pasar toda la noche con hambre, con todo y eso es más fuerte que un perro bien alimentado."
+    ],
+    "totalRefranes": 7
+  },
+  {
+    "orden": 213,
+    "nombre": "ETIMOPOYEKÚ",
+    "titulo": "ETIMOPOYEKÚ - ÒTÚRÚPÒN ÒYÈKÚ",
+    "familia": "ÒTÚRÚPÒN",
+    "esMeji": false,
+    "refranes": [
+      "No esperes por el día de la batalla para entonces afilar tus armas.",
+      "No se merienda antes de desayunar."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 214,
+    "nombre": "ÒTÚRÚPÒN ADA KI INÚ",
+    "titulo": "ÒTÚRÚPÒN ADA KI INÚ - ÒTÚRÚPÒN LAWÉ - ÒTÚRÚPÒN ÌWÒRÌ",
+    "familia": "ÒTÚRÚPÒN",
+    "esMeji": false,
+    "refranes": [
+      "Vino de paseo y se quedó viviendo.",
+      "En la guerra de familia no se adelanta."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 215,
+    "nombre": "ÒTÚRÚPÒN ÒDÍ",
+    "titulo": "ÒTÚRÚPÒN ÒDÍ",
+    "familia": "ÒTÚRÚPÒN",
+    "esMeji": false,
+    "refranes": [
+      "Salud divino tesoro.",
+      "Lo negro se pone blanco."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 216,
+    "nombre": "ÒTÚRÚPÒN OBA ARA IFÉ",
+    "titulo": "ÒTÚRÚPÒN OBA ARA IFÉ - ÒTÚRÚPÒN ÒBÀRÀ – ÒTÚRÚ PÒNDÀRÀ",
+    "familia": "ÒTÚRÚPÒN",
+    "esMeji": false,
+    "refranes": [
+      "Los maridos alaban a sus esposas; los maridos de otras personas nunca nos alabarían.",
+      "La basura lo salvo."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 217,
+    "nombre": "ÒTÚRÚPÒN ÒKÀNRÀN",
+    "titulo": "ÒTÚRÚPÒN ÒKÀNRÀN",
+    "familia": "ÒTÚRÚPÒN",
+    "esMeji": false,
+    "refranes": [
+      "Por mucho que se pesque, al mar siempre le quedan peces."
+    ],
+    "totalRefranes": 1
+  },
+  {
+    "orden": 218,
+    "nombre": "ÒTÚRÚPÒN ÌRÒSÙN",
+    "titulo": "ÒTÚRÚPÒN ÌRÒSÙN – ÒTÚRÚPÒN KÓSO",
+    "familia": "ÒTÚRÚPÒN",
+    "esMeji": false,
+    "refranes": [
+      "No le hagas a nadie lo que no te gusta que te hagan a ti.",
+      "Con la vara que tú midas con ella misma que medirán."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 219,
+    "nombre": "ÒTÚRÚPÒN WANIFÁ",
+    "titulo": "ÒTÚRÚPÒN WANIFÁ – ÒTÚRÚPÒN YÁNWO – ÒTÚRÚPÒN ÒWÒNRÌN – ÒTÚRÚPÒN OBÀLÙFON",
+    "familia": "ÒTÚRÚPÒN",
+    "esMeji": false,
+    "refranes": [
+      "Las sobras del rey son manjares para el hueco.",
+      "Cuando nos levantemos, debemos estar dándonos sabiduría los unos a los otros."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 220,
+    "nombre": "ÒTÚRÚPÒN AGEDE",
+    "titulo": "ÒTÚRÚPÒN AGEDE – ÒTÚRÚPÒN ÒGÚNDÁ – ÒTÚRÚPÒN EGÚNTÁN",
+    "familia": "ÒTÚRÚPÒN",
+    "esMeji": false,
+    "refranes": [
+      "Más vale precaver que tener que lamentar.",
+      "Deben cortarse las ramas del árbol de irókò mientras esté joven, cuando se pone vieja y crece alto, sus ramas ya no pueden cortarse fácilmente."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 221,
+    "nombre": "ÒTÚRÚPÒN ÒSÁ",
+    "titulo": "ÒTÚRÚPÒN ÒSÁ",
+    "familia": "ÒTÚRÚPÒN",
+    "esMeji": false,
+    "refranes": [
+      "Entre cielo y tierra no hay nada oculto.",
+      "Malas comunicaciones corrompen buenas maneras."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 222,
+    "nombre": "ÒTÚRÚPÒN TÁ ÈWURÉ",
+    "titulo": "ÒTÚRÚPÒN TÁ ÈWURÉ – ÒTÚRÚPÒN ÒTURA",
+    "familia": "ÒTÚRÚPÒN",
+    "esMeji": false,
+    "refranes": [
+      "Haz bien y no mires a quién.",
+      "El perro bota agua por el lado de su boca."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 223,
+    "nombre": "ÒTÚRÚPÒN ÌRÈTÈ",
+    "titulo": "ÒTÚRÚPÒN ÌRÈTÈ – ÒTÚRÚPÒN BI RÈTÈ",
+    "familia": "ÒTÚRÚPÒN",
+    "esMeji": false,
+    "refranes": [
+      "Por donde se sube se baja.",
+      "Para vivir así es mejor morirse dijo el amigo de la muerte."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 224,
+    "nombre": "ÒTÚRÚPÒN ÌKÁ",
+    "titulo": "ÒTÚRÚPÒN ÌKÁ – ÒTÚRÚPÒN’KÁ",
+    "familia": "ÒTÚRÚPÒN",
+    "esMeji": false,
+    "refranes": [
+      "Es tan cortante que se corta a sí mismo.",
+      "Los hijos deben seguir los consejos de los padres."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 225,
+    "nombre": "ÒTÚRÚPÒN ÒŞÉ",
+    "titulo": "ÒTÚRÚPÒN ÒŞÉ",
+    "familia": "ÒTÚRÚPÒN",
+    "esMeji": false,
+    "refranes": [
+      "Siempre que llueve escampa."
+    ],
+    "totalRefranes": 1
+  },
+  {
+    "orden": 226,
+    "nombre": "ÒTÚRÚPÒN OBA LOFÚN",
+    "titulo": "ÒTÚRÚPÒN OBA LOFÚN – ÒTÚRÚPÒN OBALIFÓN – ÒTÚRÚPÒN ÒFÚN",
+    "familia": "ÒTÚRÚPÒN",
+    "esMeji": false,
+    "refranes": [
+      "Aprendiz de todo y maestro de nada.",
+      "Sino no llueve hoy será mañana."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 227,
+    "nombre": "ÒŞÉ ORÓGBÈ",
+    "titulo": "ÒŞÉ ORÓGBÈ – ÒŞÉ NI LOGBÈ – ÒŞÉ OGBÈ – OŞÓ OGBÈ – OŞOMINA (227)",
+    "familia": "ÒŞÉ",
+    "esMeji": false,
+    "refranes": [
+      "Nadie sabe el bien que tiene hasta que no lo pierde.",
+      "Para sentenciar un juicio hay que oír las dos partes."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 228,
+    "nombre": "ÒŞÉ AKINODE",
+    "titulo": "ÒŞÉ AKINODE – ŞERAN ŞERAN – ÒŞÉ ÒYÈKÚ – ÒŞÉ AKÍNYODÉ",
+    "familia": "ÒŞÉ",
+    "esMeji": false,
+    "refranes": [
+      "Mosca de rey es rey.",
+      "Se conoce la tierra por el barro y el cielo por la luna."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 229,
+    "nombre": "ÒŞÉ PÀWÚRE",
+    "titulo": "ÒŞÉ PÀWÚRE – ÒŞÉ ÌWÒRÌ",
+    "familia": "ÒŞÉ",
+    "esMeji": false,
+    "refranes": [
+      "Un sabio no le dice nada de sí mismo a un amigo, de lo contrario todos sus secretos íntimos serían divulgados en la primera pelea que tengan.",
+      "No se debe llevar el corazón en las manos."
+    ],
+    "totalRefranes": 6
+  },
+  {
+    "orden": 230,
+    "nombre": "ÒŞÉ ÒDÍ",
+    "titulo": "ÒŞÉ ÒDÍ",
+    "familia": "ÒŞÉ",
+    "esMeji": false,
+    "refranes": [
+      "El que debe, paga y queda franco.",
+      "Nosotros no cogemos a un ladrón y lo dejamos sin una marca."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 231,
+    "nombre": "ÒŞÉ ÒBÀRÀ",
+    "titulo": "ÒŞÉ ÒBÀRÀ",
+    "familia": "ÒŞÉ",
+    "esMeji": false,
+    "refranes": [
+      "Una cosa piensa el borracho y otra el bodeguero.",
+      "La lengua es el azote del cuerpo."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 232,
+    "nombre": "ÒŞÉ POLO ÒKÀNRÀN",
+    "titulo": "ÒŞÉ POLO ÒKÀNRÀN – ÒŞÉ ÒKÀNRÀN – ÒŞÉ Ò TE KÀNNKÀN",
+    "familia": "ÒŞÉ",
+    "esMeji": false,
+    "refranes": [
+      "Amigo de tres días no se le enseña su fondo.",
+      "Las apariencias engañan."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 233,
+    "nombre": "ÒŞÉ LESO",
+    "titulo": "ÒŞÉ LESO – ÒŞÉ ÌRÒSÙN – ÒŞÉ ÌMÙLÈ – ÒŞÉ OLÓSÙN",
+    "familia": "ÒŞÉ",
+    "esMeji": false,
+    "refranes": [
+      "Sí agua no llueve, maíz no crece.",
+      "El peso de agua dulce no debe ir a agua salada."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 234,
+    "nombre": "ÒŞÉ INIWO",
+    "titulo": "ÒŞÉ INIWO – ÒŞÉ ONIWO – ÒŞÉ OLOÒGÚN – ÒŞÉ ÒWÒNRÍN",
+    "familia": "ÒŞÉ",
+    "esMeji": false,
+    "refranes": [
+      "Ojos que no ven, corazón que no siente."
+    ],
+    "totalRefranes": 1
+  },
+  {
+    "orden": 235,
+    "nombre": "ÒŞÉ ÒMÓLÚ",
+    "titulo": "ÒŞÉ ÒMÓLÚ – ÒŞÉ ÒGÚNDÁ – ÒŞÉ GÚNDÁ – ÒŞÉ EGÚNTÁN",
+    "familia": "ÒŞÉ",
+    "esMeji": false,
+    "refranes": [
+      "Lo que se deja no se vuelve a recoger.",
+      "A uno no le dan las flechas sin antes ir al campo de batalla."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 236,
+    "nombre": "ÒŞÉ ÒSÁ",
+    "titulo": "ÒŞÉ ÒSÁ – ÒŞÉ MÀSÁ",
+    "familia": "ÒŞÉ",
+    "esMeji": false,
+    "refranes": [
+      "Nada puede simpatizar como una madre.",
+      "Buen hijo tiene la bendición de su madre y de Dios."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 237,
+    "nombre": "ÒŞÉ AWÚRELÀ",
+    "titulo": "ÒŞÉ AWÚRELÀ – ÒŞÉ ÒTURA – ÒŞÉTURÁ – ÒŞÉ ELÉRÈ",
+    "familia": "ÒŞÉ",
+    "esMeji": false,
+    "refranes": [
+      "La batalla ha llegado, la batalla ha regresado, pero si el hombre parte con la muerte no regresa más.",
+      "El refrán es el caballo de la conversación."
+    ],
+    "totalRefranes": 9
+  },
+  {
+    "orden": 238,
+    "nombre": "ÒŞÉ ÌRÈTÈ",
+    "titulo": "ÒŞÉ ÌRÈTÈ – ÒŞÉ BÌÍLÈ – ÒŞÉ BI ÌRÈTÈ SILE AJÉ",
+    "familia": "ÒŞÉ",
+    "esMeji": false,
+    "refranes": [
+      "Cuando se elige bien el camino se llega a la meta."
+    ],
+    "totalRefranes": 1
+  },
+  {
+    "orden": 239,
+    "nombre": "ÒŞÉ ÌKÁ",
+    "titulo": "ÒŞÉ ÌKÁ – ÒŞÉ RIKÁ – ÒŞÉ OLÓFÀ – ÒŞÉ ARA OFÁ",
+    "familia": "ÒŞÉ",
+    "esMeji": false,
+    "refranes": [
+      "La paciencia tiene un límite.",
+      "Las cosas se hacen en el momento preciso."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 240,
+    "nombre": "ÒŞÉ ÒTÚRÚPÒN",
+    "titulo": "ÒŞÉ ÒTÚRÚPÒN",
+    "familia": "ÒŞÉ",
+    "esMeji": false,
+    "refranes": [
+      "El que cree engañar a Dios se está engañando a sí mismo.",
+      "El hombre que parte con la muerte no regresa más."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 241,
+    "nombre": "ÒŞÉ NIFÚN",
+    "titulo": "ÒŞÉ NIFÚN – ÒŞÉ ÒFÚN – ÒŞÉ FUNFUN BI AJÉ – ÒŞÉFÚ",
+    "familia": "ÒŞÉ",
+    "esMeji": false,
+    "refranes": [
+      "El preguntar salva al hombre de errores, pues el no preguntar nos crea problemas.",
+      "El cochino más ruin salvo la puercada."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 242,
+    "nombre": "ÒFÚN NAGBÈ",
+    "titulo": "ÒFÚN NAGBÈ (242) – ÒFÚN OGBÈ – ÒFÚN NO’GBÈ – ÒFÚN’GBÈ",
+    "familia": "ÒFÚN",
+    "esMeji": false,
+    "refranes": [
+      "El pensamiento de un lobo basta para matar una oveja.",
+      "Ningún desastre afecta a la tiñosa."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 243,
+    "nombre": "ÒFÚN JÈMILO",
+    "titulo": "ÒFÚN JÈMILO – ÒFÚN ÒYÈKÚ",
+    "familia": "ÒFÚN",
+    "esMeji": false,
+    "refranes": [
+      "Tanto bien como hagas, así será la recompensa.",
+      "Primero Dios y después los santos."
+    ],
+    "totalRefranes": 5
+  },
+  {
+    "orden": 244,
+    "nombre": "ÒFÚN IGANDO",
+    "titulo": "ÒFÚN IGANDO – ÒFÚN ÌWÒRÌ – ÒFÚN GONDÓ",
+    "familia": "ÒFÚN",
+    "esMeji": false,
+    "refranes": [
+      "Cuando dos reyes se embarcan en un mismo bote, uno de los dos no llega a la meta.",
+      "Cuando no se conoce el terreno, primero se mira antes de pisarlo."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 245,
+    "nombre": "ÒFÚN’DÍ",
+    "titulo": "ÒFÚN’DÍ – ÒFÚN ÒDÍ",
+    "familia": "ÒFÚN",
+    "esMeji": false,
+    "refranes": [
+      "El que mucho abarca poco aprieta.",
+      "En el pantano también crecen las flores."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 246,
+    "nombre": "ÒFÚN SUUSUU",
+    "titulo": "ÒFÚN SUUSUU – ÒFÚN ÒBÀRÀ – ÒFÚN BÀLÁBÀ – ÒFÚN BÀLÀBÀLÀ",
+    "familia": "ÒFÚN",
+    "esMeji": false,
+    "refranes": [
+      "Cuando el hombre y la mujer son viejos como la paloma, para pisar no tienen problemas.",
+      "Se es útil pero no necesario."
+    ],
+    "totalRefranes": 2
+  },
+  {
+    "orden": 247,
+    "nombre": "OFIRAN EKÙN",
+    "titulo": "OFIRAN EKÙN – ÒFÚN ÒKÀNRÀN",
+    "familia": "ÒFÚN",
+    "esMeji": false,
+    "refranes": [
+      "De los cobardes no se ha escrito nada."
+    ],
+    "totalRefranes": 1
+  },
+  {
+    "orden": 248,
+    "nombre": "ÒFÚN BIROSO",
+    "titulo": "ÒFÚN BIROSO – ÒFÚN ÌRÒSÙN – ÒFÚN ROJÚ",
+    "familia": "ÒFÚN",
+    "esMeji": false,
+    "refranes": [
+      "El orgullo con humillación se paga.",
+      "Cada uno tiene asignado su destino."
+    ],
+    "totalRefranes": 7
+  },
+  {
+    "orden": 249,
+    "nombre": "ÒFÚN FUNI",
+    "titulo": "ÒFÚN FUNI – ÒFÚN LERIN – ÒFÚN ÒWÒNRÍN – ÒFÚN MEYIN",
+    "familia": "ÒFÚN",
+    "esMeji": false,
+    "refranes": [
+      "La justicia tarda pero llega.",
+      "Lo que muere renace"
+    ],
+    "totalRefranes": 8
+  },
+  {
+    "orden": 250,
+    "nombre": "ÒFÚN FUNDA",
+    "titulo": "ÒFÚN FUNDA – ÒFÚN EKO – ÒFÚN TOPOLA – ÒFÚN DÚN – ÒFÚN FONDÁ – ÒFÚN OLÓFÒÓFÓ – ÒFÚN TOLA – ÒFÚN ÒGÚNDÁ – ÒFÚN EGÚNTÁN",
+    "familia": "ÒFÚN",
+    "esMeji": false,
+    "refranes": [
+      "Mira para adelante no para atrás.",
+      "El que imita fracasa."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 251,
+    "nombre": "ÒFÚN’SÁ",
+    "titulo": "ÒFÚN’SÁ – ÒFÚN ÒSÁ – ÒFÚN SÀLÚSUN (ÒFÚN FROTA CON EL OSÙN) – ÒFÚN SÀWÓ (ÒFÚN ADMINISTRA LA MEDICINA)",
+    "familia": "ÒFÚN",
+    "esMeji": false,
+    "refranes": [
+      "Òfún’sá es como el coco, negro por fuera y blanco por dentro.",
+      "El mono se puso la piel de jabalí, pero murió mono."
+    ],
+    "totalRefranes": 8
+  },
+  {
+    "orden": 252,
+    "nombre": "ÒFÚN TÓPOLÁ",
+    "titulo": "ÒFÚN TÓPOLÁ – ÒFÚN ÒTURA – ÒFÚN ÌN TÓLÁ",
+    "familia": "ÒFÚN",
+    "esMeji": false,
+    "refranes": [
+      "Cabeza verde cabeza hueca, cuando hay cabeza el sombrero no se lleva en las manos.",
+      "Lo que no es bueno al comienzo, no es bueno final."
+    ],
+    "totalRefranes": 7
+  },
+  {
+    "orden": 253,
+    "nombre": "ÒFÚN BILE",
+    "titulo": "ÒFÚN BILE – ÒFÚN BÈHÌN – ÒFÚN ÌRÈTÈ – ÒFÚN ERÉTÈ",
+    "familia": "ÒFÚN",
+    "esMeji": false,
+    "refranes": [
+      "El espíritu le es al cuerpo en la vida, como las alas al pájaro en el cielo.",
+      "Qué ciego le explica a uno el camino."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 254,
+    "nombre": "ÒFÚN’KÁ",
+    "titulo": "ÒFÚN’KÁ – ÒFÚN KAMALA – ÒFÚN ÌKÁ",
+    "familia": "ÒFÚN",
+    "esMeji": false,
+    "refranes": [
+      "El hijo bueno es el tesoro de sus padres.",
+      "El huevo del grillo no coge la brizna de la hierba."
+    ],
+    "totalRefranes": 4
+  },
+  {
+    "orden": 255,
+    "nombre": "ÒFÚN BA TUUTUU",
+    "titulo": "ÒFÚN BA TUUTUU – ÒFÚN ÒTÚRÚPÒN",
+    "familia": "ÒFÚN",
+    "esMeji": false,
+    "refranes": [
+      "La casualidad no existe.",
+      "Dos babosas nunca luchan entre sí."
+    ],
+    "totalRefranes": 3
+  },
+  {
+    "orden": 256,
+    "nombre": "ÒFÚN ŞEWE",
+    "titulo": "ÒFÚN ŞEWE – ÒFÚN ONILEŞE – ÒFÚN ÒŞÉ – ÒFÚN ONÍLÈSUN (256)",
+    "familia": "ÒFÚN",
+    "esMeji": false,
+    "refranes": [
+      "Vivir con una persona humildemente refresca la mente.",
+      "Si los Òrişà no me dan nada, yo no puedo hacer por ellos."
+    ],
+    "totalRefranes": 5
+  }
+]

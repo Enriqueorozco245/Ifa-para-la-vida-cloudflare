@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title description">
+  <title id="title">Emblema de Ifá para la vida</title>
+  <desc id="description">Círculo dorado con un árbol geométrico que forma la letra I de Ifá.</desc>
+  <defs>
+    <linearGradient id="gold" x1="16" y1="12" x2="80" y2="84" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0D99D"/>
+      <stop offset="0.48" stop-color="#D6BB79"/>
+      <stop offset="1" stop-color="#A8792A"/>
+    </linearGradient>
+  </defs>
+  <circle cx="48" cy="48" r="44" fill="#071B21" stroke="url(#gold)" stroke-width="2"/>
+  <circle cx="48" cy="48" r="37.5" fill="none" stroke="#D6BB79" stroke-opacity=".5"/>
+  <path d="M48 25v45M48 39 35 31M48 46 29 40M48 39l13-8M48 46l19-6M48 61 37 72M48 61l11 11M48 58 32 67M48 58l16 9" fill="none" stroke="url(#gold)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m43 20 9-5" fill="none" stroke="#F0D99D" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="48" cy="49" r="4" fill="#071B21" stroke="#F0D99D" stroke-width="2"/>
+  <g fill="#D6BB79">
+    <path d="m48 5 3 3-3 3-3-3z"/>
+    <path d="m91 48-3 3-3-3 3-3z"/>
+    <path d="m48 91-3-3 3-3 3 3z"/>
+    <path d="m5 48 3-3 3 3-3 3z"/>
+  </g>
+</svg>
