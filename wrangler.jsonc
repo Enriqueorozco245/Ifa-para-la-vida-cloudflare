@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "ifa-para-la-vida-copy",
+"name": "ifa-para-la-vida-cloudflare",
   "main": "dist/server/index.js",
   "compatibility_date": "2026-08-31",
   "compatibility_flags": ["nodejs_compat"],
