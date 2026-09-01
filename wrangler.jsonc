@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-"name": "ifa-para-la-vida-cloudflare",
+  "name": "ifa-para-la-vida-cloudflare",
   "main": "dist/server/index.js",
   "compatibility_date": "2026-08-31",
   "compatibility_flags": ["nodejs_compat"],
@@ -17,8 +17,15 @@
     "directory": "dist/client",
     "binding": "ASSETS"
   },
- 
   "observability": {
     "enabled": true
-  }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ifa-para-la-vida-copy",
+      "database_id": "bfca43e3-cb88-483f-afbd-5aabc406d58a",
+      "migrations_dir": "migrations"
+    }
+  ]
 }
